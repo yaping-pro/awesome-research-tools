@@ -15,6 +15,7 @@ limits:
   - "不承诺任何检测分数：确定性替换仅挪约 0.01"
   - "40% 修改率是无公开支持的经验目标"
   - "不能替代 AI 使用披露"
+  - "不锁定限定词与因果强度：把「可能」删掉、把「相关」写成「显著相关」，改完自己要逐条 diff"
 claims_checked:
   - claim: "72 个 AI 高频词"
     verdict: "partial"
@@ -28,7 +29,7 @@ status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:
-  anti-defensive-writing: "治立场弱"
+  anti-defensive-writing: "治立场弱；两个一起用要先立主张再降机器味，并用 diff 守住限定词"
 ---
 
 # aigc-reduce

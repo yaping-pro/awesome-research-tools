@@ -136,7 +136,7 @@ def render_readme(entries: list[dict]) -> str:
     a("3. **场景互斥**：`scenario_key` 全局唯一；能与已有条目互换的，合并或拒绝。")
     a("4. **至少一条宣传经核对**：写进 `claims_checked`，允许裁定为 `false`，但必须写。")
     a("5. **近 12 个月有提交**：否则只能以 `stale` 入库。")
-    a("6. **不碰红线**：盗版语料、要求上传未发表稿件到陌生服务、无来源的“通过检测”承诺。")
+    a("6. **不碰红线**：盗版语料、默认白送未发表全文或审稿材料给陌生服务、无来源的“通过检测”承诺。核心功能必须外传时（例如单张图路径识别），`limits` 第一条须写明外传什么、发往哪里、代价多少。")
     a("")
     a("完整方法与复核流程见 [docs/methodology.md](docs/methodology.md)，提 PR 前读 [CONTRIBUTING.md](CONTRIBUTING.md)。")
     a("")

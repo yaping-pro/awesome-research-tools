@@ -1,5 +1,5 @@
 {
- "count": 31,
+ "count": 32,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -63,7 +63,8 @@
    "limits": [
     "不承诺任何检测分数：确定性替换仅挪约 0.01",
     "40% 修改率是无公开支持的经验目标",
-    "不能替代 AI 使用披露"
+    "不能替代 AI 使用披露",
+    "不锁定限定词与因果强度：把「可能」删掉、把「相关」写成「显著相关」，改完自己要逐条 diff"
    ],
    "claims_checked": [
     {
@@ -83,7 +84,7 @@
    "verified_by": "steven",
    "verified_at": "2026-12-23",
    "related": {
-    "anti-defensive-writing": "治立场弱"
+    "anti-defensive-writing": "治立场弱；两个一起用要先立主张再降机器味，并用 diff 守住限定词"
    },
    "dossier": "entries/aigc-reduce.md"
   },
@@ -225,6 +226,61 @@
     "scientific-agent-skills": "通用库手册"
    },
    "dossier": "entries/biomcp.md"
+  },
+  {
+   "slug": "cell-su7",
+   "name": "cell_su7",
+   "repo": "yrui-cmd/cell_su7",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "raster-to-editable",
+   "scenario": "我只有一张 **PNG 版示意图**，想改成能拖能改字的 PPT/AI，不想从头重画",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "bash setup.sh（macOS）/ setup.ps1（Windows）；装成 Codex skill，配小描 API key",
+   "os": [
+    "macOS",
+    "Windows"
+   ],
+   "requires": [
+    "Python 3",
+    "PowerPoint 或 Adobe Illustrator",
+    "小描 API 额度（约 1 元/图）"
+   ],
+   "limits": [
+    "图像要上传到第三方服务 xiaomiao-ai.com 做路径识别：未发表图/涉密图先自行评估，别直接丢",
+    "按图计费，官方口径约 1 元/张；额度消耗不受本仓库控制",
+    "Mac 的 Illustrator 分支只做过模拟测试、未在 Mac 桌面实测；Mac PPT 复用 Windows 的 OOXML 后端",
+    "还原质量逐图而异：字体替换、文字回填位置、复合路径镂空都需要对照原图核一遍"
+   ],
+   "claims_checked": [
+    {
+     "claim": "把 PNG 还原成可编辑 PPT 或 Illustrator，文字是真文本框",
+     "verdict": "partial",
+     "evidence": "README 描述 text-manifest → 去字 → 路径 SVG → 原生对象；本地树含 tests/test-powerpoint-e2e.ps1 与 test-illustrator-e2e.ps1，但只能证明流程存在，未复跑真图"
+    },
+    {
+     "claim": "400 多个收藏",
+     "verdict": "unverified",
+     "evidence": "仓库 677★（2026-12-23 查询）；star 与 bookmark 不是同一指标，帖子未给来源"
+    },
+    {
+     "claim": "MIT 开源、最近一直在更新",
+     "verdict": "true",
+     "evidence": "LICENSE=MIT；pushed_at 2026-12-19"
+    }
+   ],
+   "stars": 677,
+   "last_push": "2026-12-19",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "scientific-figure-design": "从零画框图（Draw.io 可改）；已有位图才用 cell_su7 反推",
+    "cns-skills": "生成新图并排成可投版式；不做位图反向重建",
+    "paperdraw": "统计图/表，数字可改；不处理截图类示意图"
+   },
+   "dossier": "entries/cell-su7.md"
   },
   {
    "slug": "citation-snowball",
