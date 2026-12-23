@@ -14,7 +14,7 @@ requires: ["Agent Skills 运行时"]
 limits:
   - "面向演示/文档版式，不是期刊栏宽规范"
 claims_checked: []
-stars: "83720"
+stars: 83720
 last_push: "2026-12-22"
 status: "active"
 verified_by: "steven"

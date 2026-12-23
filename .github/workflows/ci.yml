@@ -17,9 +17,9 @@ jobs:
       - name: Validate entries
         run: python scripts/validate.py
       - name: Generated files are up to date
-        run: python scripts/build_index.py --check
+        run: python scripts/build.py --check
       - name: CLI smoke test
         run: |
-          python scripts/rcat.py find "审稿意见不知道从哪写" | head -5
-          python scripts/rcat.py list --json > /dev/null
-          python scripts/rcat.py show $(ls entries | grep -v '^_' | head -1 | sed 's/\.md$//') > /dev/null
+          python scripts/find.py "审稿意见不知道从哪写" | head -5
+          python scripts/find.py list --json > /dev/null
+          python scripts/find.py show $(ls entries | grep -v '^_' | head -1 | sed 's/\.md$//') > /dev/null

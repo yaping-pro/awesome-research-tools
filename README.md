@@ -1,10 +1,10 @@
-# Awesome Research Dossiers
+# Awesome Research Tools
 
-> 科研 Agent 工具的**场景索引 + 核验档案**。不看谁星多，只看你此刻该用哪个、什么时候别用、它的宣传里哪句站不住。
+> 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-31-2ea043) ![active](https://img.shields.io/badge/active-31-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-23-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey)
+![entries](https://img.shields.io/badge/entries-31-2ea043) ![active](https://img.shields.io/badge/active-31-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-23-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
-**中文** · [English](docs/README.en.md)
+**中文** · [English](README.en.md)
 
 ## 为什么不是又一个 awesome 列表
 
@@ -15,7 +15,19 @@
 | 写不写缺点 | 不写 | 偶尔 | **必填** `limits`，至少一条硬限制 |
 | 宣传与事实 | 照抄 | 照抄 | `claims_checked`：宣称 → 裁定 → 证据 |
 | 失效处理 | 掉出阈值即消失 | 链接烂掉 | 标 `stale` 保留，附失效原因 |
-| 给谁用 | 人 | 人 | **人 + Agent**（`catalog.json` + `rcat` 检索） |
+| 给谁用 | 人 | 人 | **人 + Agent**（`catalog.json` + `find.py` 检索） |
+
+## 它长什么样：一条真实查询
+
+```console
+$ python3 scripts/find.py "审稿意见不知道从哪写"
+ 40  paper2rebuttal  (投稿与返修)
+     处境：我收到审稿意见了，对着几页提问不知道从哪写起
+     限制：只搭框架，不替你补实验
+     安装：conda Python 3.10，配 .env 模型 key 后跑 app.py
+```
+
+命中靠处境词，不靠工具名——你不需要先知道它叫什么。能不能进来，由下面六条决定。
 
 ## 收录门禁（六条，任一不过不进正文）
 
@@ -109,13 +121,13 @@
 ## 用命令行查，而不是靠记忆
 
 ```bash
-python3 scripts/rcat.py find "审稿意见不知道从哪写"     # 按处境检索
-python3 scripts/rcat.py show rebuttal-drafting          # 看完整档案
-python3 scripts/rcat.py install rebuttal-drafting       # 只要安装步骤
-python3 scripts/rcat.py list --category figures --json  # 机器可读
+python3 scripts/find.py "审稿意见不知道从哪写"          # 按处境检索
+python3 scripts/find.py show rebuttal-drafting          # 看完整档案
+python3 scripts/find.py install rebuttal-drafting       # 只要安装步骤
+python3 scripts/find.py list --category figures --json  # 机器可读
 ```
 
-`catalog.json` 是同一份数据的机器视图，Agent 可直接读取或用 `rcat --json` 查询。
+`catalog.json` 是同一份数据的机器视图；Agent 直接读它，或用 `find.py --json` 查询。
 
 ## 许可需要你自己确认
 
@@ -146,4 +158,4 @@ python3 scripts/rcat.py list --category figures --json  # 机器可读
 
 ---
 
-<sub>README 由 `scripts/build_index.py` 从 `entries/*.md` 生成，请勿手改。</sub>
+<sub>README 由 `scripts/build.py` 从 `entries/*.md` 生成，请勿手改。</sub>

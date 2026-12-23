@@ -9,7 +9,7 @@
 - [ ] 至少一条 `limits` 是真会咬人的限制
 - [ ] `claims_checked` 至少一条并附证据位置
 - [ ] 无 LICENSE 的条目已设 `license_status` + `license_note`
-- [ ] `python3 scripts/validate.py && python3 scripts/build_index.py` 通过
+- [ ] `python3 scripts/validate.py && python3 scripts/build.py` 通过
 - [ ] 没有手改 `README.md` / `catalog.json`
 
 ## 证据

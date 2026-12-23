@@ -15,7 +15,7 @@ limits:
   - "AUC≈0.72 的相对定位，不替代真实评审"
   - "22 个会议 55,787 篇，覆盖不到的方向无参照"
 claims_checked: []
-stars: "1631"
+stars: 1631
 last_push: "2026-12-23"
 status: "active"
 verified_by: "steven"

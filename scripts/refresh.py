@@ -52,8 +52,9 @@ def gh_meta(repo: str) -> dict:
     }
 
 
-def set_field(front: str, key: str, value) -> str:
-    return re.sub(rf"(?m)^{re.escape(key)}:.*$", f'{key}: "{value}"', front)
+def set_field(front: str, key: str, value, quote: bool = True) -> str:
+    text = f'"{value}"' if quote else str(value)
+    return re.sub(rf"(?m)^{re.escape(key)}:.*$", f"{key}: {text}", front)
 
 
 def main() -> int:
@@ -95,7 +96,7 @@ def main() -> int:
         print(f"{meta['slug']}: " + "; ".join(notes))
         if args.write:
             front = text[:end]
-            front = set_field(front, "stars", str(live["stars"]))
+            front = set_field(front, "stars", int(live["stars"]), quote=False)
             front = set_field(front, "last_push", live["last_push"])
             front = set_field(front, "status", status)
             path.write_text(front + text[end:], encoding="utf-8")
@@ -103,7 +104,7 @@ def main() -> int:
     if not changes:
         print("all metadata current")
     elif not args.write:
-        print(f"\n{changes} entries out of date — rerun with --write, then scripts/build_index.py")
+        print(f"\n{changes} entries out of date — rerun with --write, then scripts/build.py")
     return 0
 
 

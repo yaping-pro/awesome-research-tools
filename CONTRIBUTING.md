@@ -10,7 +10,7 @@
 ```bash
 python3 -m pip install -r requirements.txt
 python3 scripts/validate.py
-python3 scripts/build_index.py
+python3 scripts/build.py
 ```
 
 三条都过，再提 PR。
@@ -70,7 +70,7 @@ related:
 - [ ] 至少一条 `limits` 是真会在使用中咬人的限制
 - [ ] `claims_checked` 至少一条，或写明无需核对的原因
 - [ ] 无 LICENSE 的条目已设 `license_status: missing` + `license_note`
-- [ ] `python3 scripts/validate.py && python3 scripts/build_index.py` 通过
+- [ ] `python3 scripts/validate.py && python3 scripts/build.py` 通过
 - [ ] 没有手改 `README.md` 或 `catalog.json`（它们由脚本生成）
 
 ## 不接受

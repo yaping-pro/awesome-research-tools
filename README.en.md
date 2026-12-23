@@ -1,6 +1,8 @@
-# Awesome Research Dossiers (English)
+# Awesome Research Tools (English)
 
-Scenario-first, verification-first index of agent skills and tools for research — **31 hand-verified dossiers** covering hypothesis framing, literature discovery, drafting, figures, self-audit, submission/rebuttal, talks and posters, plus domain tooling (3D Slicer, Fiji/ImageJ, OriginPro, biomedical MCP servers) and one fully autonomous pipeline.
+[中文](README.md) · **English**
+
+Scenario-first, verification-first index of agent skills and tools for research — **31 hand-verified entries** covering hypothesis framing, literature discovery, drafting, figures, self-audit, submission/rebuttal, talks and posters, plus domain tooling (3D Slicer, Fiji/ImageJ, OriginPro, biomedical MCP servers) and one fully autonomous pipeline.
 
 Most awesome lists answer “what exists?”. This one answers three questions per entry:
 
@@ -13,10 +15,10 @@ The index content is in Chinese, because the target users are Chinese-speaking r
 ## Use it from an agent
 
 ```bash
-python3 scripts/rcat.py find "review comments, no idea where to start"   # English keywords work too
-python3 scripts/rcat.py show rebuttal-drafting
-python3 scripts/rcat.py install rebuttal-drafting
-python3 scripts/rcat.py list --category figures --json
+python3 scripts/find.py find "review comments, no idea where to start"   # English keywords work too
+python3 scripts/find.py show rebuttal-drafting
+python3 scripts/find.py install rebuttal-drafting
+python3 scripts/find.py list --category figures --json
 ```
 
 `catalog.json` holds the same data with English keys — feed it to an agent, or point it at the schema in `entries/_schema.json`.
@@ -28,10 +30,10 @@ Six gates (see [methodology](methodology.md)): determinable license, an executab
 ## Maintaining
 
 - `scripts/validate.py` — schema, cross-entry uniqueness, optional `--links`
-- `scripts/build_index.py` — regenerates `README.md` + `catalog.json`; `--check` fails on drift
+- `scripts/build.py` — regenerates `README.md` + `catalog.json`; `--check` fails on drift
 - `scripts/refresh.py` — weekly metadata refresh, marks entries `stale` after 12 months
 - CI runs all three; PRs that hand-edit generated files are rejected
 
 ## License
 
-Docs and dossiers: **CC BY 4.0**. Scripts: **MIT**. No third-party code is vendored here; `install` fields only point upstream.
+Docs and entries: **CC BY 4.0**. Scripts: **MIT**. No third-party code is vendored here; `install` fields only point upstream.
