@@ -1,0 +1,32 @@
+name: 建议收录
+description: 推荐一个科研 Agent 工具 / skill
+labels: [suggestion]
+body:
+  - type: input
+    id: repo
+    attributes: { label: 仓库地址, placeholder: "https://github.com/owner/name" }
+    validations: { required: true }
+  - type: textarea
+    id: situation
+    attributes:
+      label: 什么处境下用它
+      description: 第一人称、一句话。写“我想用 AI 做科研”会被打回。
+      placeholder: "我收到审稿意见了，对着几页提问不知道从哪写起"
+    validations: { required: true }
+  - type: textarea
+    id: replaces
+    attributes:
+      label: 它替代了现有哪一条？为什么不能合并
+      description: 若与 entries/ 中某条可互换，请说明二选一的边界；否则合并。
+  - type: textarea
+    id: limits
+    attributes:
+      label: 你踩到的硬限制
+      description: OS、付费软件、是否只能出位图、是否停更、许可证问题……
+    validations: { required: true }
+  - type: textarea
+    id: claims
+    attributes:
+      label: 至少一条宣传核对
+      description: 帖子/README 怎么说 + 你查到的实际（文件、行号、issue 号）
+    validations: { required: true }

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yaping-pro/awesome-research-dossiers/entries/_schema.json",
+  "title": "Research dossier entry front matter",
+  "description": "One file per project under entries/. Body (below the front matter) is free-form markdown. Validated by scripts/validate.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug", "name", "repo", "category", "category_label", "scenario_key",
+    "scenario", "license", "license_status", "install", "os", "requires",
+    "limits", "claims_checked", "stars", "last_push", "status",
+    "verified_by", "verified_at"
+  ],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "repo": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$" },
+    "category": {
+      "type": "string",
+      "enum": ["hypothesis", "literature", "writing", "figures", "audit", "submission", "presentation", "domain", "autonomy"]
+    },
+    "category_label": { "type": "string", "minLength": 1 },
+    "scenario_key": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Globally unique. Two entries must never claim the same situation." },
+    "scenario": { "type": "string", "minLength": 8, "description": "First-person situation, Chinese. This is what users search." },
+    "license": { "type": "string", "minLength": 1 },
+    "license_status": {
+      "type": "string",
+      "enum": ["declared", "missing", "restricted"],
+      "description": "declared = SPDX-ish id; missing = no LICENSE file; restricted = non-OSI, non-commercial, or unverifiable terms"
+    },
+    "license_note": { "type": "string", "description": "Required when license_status is missing or restricted" },
+    "install": { "type": "string", "minLength": 4 },
+    "os": { "type": "array", "items": { "enum": ["any", "Linux", "macOS", "Windows"] }, "minItems": 1, "uniqueItems": true },
+    "requires": { "type": "array", "items": { "type": "string" } },
+    "limits": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Hard limits. At least one: what this tool cannot do or what will bite the user." },
+    "claims_checked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "verdict", "evidence"],
+        "properties": {
+          "claim": { "type": "string" },
+          "verdict": { "enum": ["true", "partial", "false", "unverified"] },
+          "evidence": { "type": "string", "minLength": 3 }
+        }
+      }
+    },
+    "stars": { "type": "integer", "minimum": 0 },
+    "last_push": { "type": "string", "format": "date" },
+    "status": { "enum": ["active", "stale", "archived"] },
+    "verified_by": { "type": "string", "minLength": 1 },
+    "verified_at": { "type": "string", "format": "date" },
+    "related": {
+      "type": "object",
+      "description": "slug -> why you would pick it instead",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

@@ -1,0 +1,1087 @@
+{
+ "count": 31,
+ "schema": "entries/_schema.json",
+ "entries": [
+  {
+   "slug": "ai-scientist",
+   "name": "AI-Scientist（Sakana）",
+   "repo": "SakanaAI/AI-Scientist",
+   "category": "autonomy",
+   "category_label": "全自动科研",
+   "scenario_key": "autonomous-research",
+   "scenario": "我想亲眼看看 AI 能不能自己跑完一轮科研",
+   "license": "非 OSI：The AI Scientist Source Code License",
+   "license_status": "declared",
+   "install": "conda 建环境 + texlive，按 README 跑",
+   "os": [
+    "Linux"
+   ],
+   "requires": [
+    "NVIDIA CUDA",
+    "texlive-full",
+    "Python 3.11"
+   ],
+   "limits": [
+    "会执行 LLM 写的代码，必须容器化断网",
+    "每模板 50 ideas 的跑法成本真实",
+    "许可含使用限制，商用前逐条读"
+   ],
+   "claims_checked": [
+    {
+     "claim": "论文有 ICML 版本",
+     "verdict": "unverified",
+     "evidence": "仓库 CITATION 指 arXiv:2408.06292 预印本；v2 是另一个仓库"
+    }
+   ],
+   "stars": 15174,
+   "last_push": "2026-12-09",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "taste-amplifier": "人主导的选题"
+   },
+   "dossier": "entries/ai-scientist.md"
+  },
+  {
+   "slug": "aigc-reduce",
+   "name": "AIGC Reduce",
+   "repo": "xiaofenggan01/aigc-reduce",
+   "category": "audit",
+   "category_label": "自查与核验",
+   "scenario_key": "ai-tone-reduction",
+   "scenario": "我的稿子读起来**一眼 AI 味**，模板句和机械过渡满天飞",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 装入 skills 目录，跑 scripts/aigc_scan.py",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3"
+   ],
+   "limits": [
+    "不承诺任何检测分数：确定性替换仅挪约 0.01",
+    "40% 修改率是无公开支持的经验目标",
+    "不能替代 AI 使用披露"
+   ],
+   "claims_checked": [
+    {
+     "claim": "72 个 AI 高频词",
+     "verdict": "partial",
+     "evidence": "实际按 11 类模式组织，每类下列高危词与替换示例"
+    },
+    {
+     "claim": "降低 AIGC 查重率",
+     "verdict": "partial",
+     "evidence": "仓库自述：降分靠重写，换词只挪 0.01"
+    }
+   ],
+   "stars": 1015,
+   "last_push": "2026-12-12",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "anti-defensive-writing": "治立场弱"
+   },
+   "dossier": "entries/aigc-reduce.md"
+  },
+  {
+   "slug": "alterlab-academic-skills",
+   "name": "AlterLab Academic Skills",
+   "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "discipline-toolkit",
+   "scenario": "我要做空间转录组/单细胞/化学信息学这类具体分析，不想自己拼库",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "/plugin marketplace add AlterLab-IEU/AlterLab-Academic-Skills 后装单个领域",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "uv",
+    "Python >= 3.12"
+   ],
+   "limits": [
+    "241 个 skill 全装会挤占上下文，按领域装",
+    "广不等于深，用前看 evals 与 last_updated"
+   ],
+   "claims_checked": [],
+   "stars": 108,
+   "last_push": "2026-12-16",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "scientific-agent-skills": "177 skill 的库手册路线"
+   },
+   "dossier": "entries/alterlab-academic-skills.md"
+  },
+  {
+   "slug": "anti-defensive-writing",
+   "name": "Anti-Defensive Writing",
+   "repo": "Kiterlin/anti-defensive-writing",
+   "category": "writing",
+   "category_label": "动笔写作",
+   "scenario_key": "claim-strength",
+   "scenario": "我的结论**明明有证据，却写得像在提前认错",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "复制 SKILL.md 所在目录到 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "纯规范无脚本无评测，弱模型易删过头",
+    "2026-10 后未更新",
+    "管不了相关性夸大成因果"
+   ],
+   "claims_checked": [],
+   "stars": 2783,
+   "last_push": "2026-10-17",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "aigc-reduce": "治机器味"
+   },
+   "dossier": "entries/anti-defensive-writing.md"
+  },
+  {
+   "slug": "best-paper-writing-skill",
+   "name": "Best Paper Writing Skill",
+   "repo": "gulucaptain/Best-Paper-Writing-Skill",
+   "category": "writing",
+   "category_label": "动笔写作",
+   "scenario_key": "first-draft-abstract-intro",
+   "scenario": "思路和实验数据都有了，就差把它写成顶会英文",
+   "license": "CC-BY-4.0",
+   "license_status": "declared",
+   "install": "复制 skills/bestpaper-writing 到 ~/.agents/skills（或按 install.sh）",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "只覆盖 Title/Abstract/Intro/Method/Experiments 与配图规划，不做 related work、rebuttal、proofreading",
+    "语料是 CV/AI/ML 顶会，其他学科风格不适用"
+   ],
+   "claims_checked": [
+    {
+     "claim": "60 篇获奖论文全部用于生成",
+     "verdict": "partial",
+     "evidence": "55 篇逐句标注 + 5 篇 2024 年留作测试，见 PAPER_LIST.md"
+    }
+   ],
+   "stars": 1962,
+   "last_push": "2026-11-26",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paperdraw": "结果图排版",
+    "cns-skills": "可编辑矢量主图"
+   },
+   "dossier": "entries/best-paper-writing-skill.md"
+  },
+  {
+   "slug": "biomcp",
+   "name": "BioMCP",
+   "repo": "genomoncology/biomcp",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "biomedical-data-query",
+   "scenario": "我只想快速查文献/变异/通路/药物/临床试验",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "cargo install 或下载 release 二进制（PyPI 包名 biomcp-cli）",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "单个二进制"
+   ],
+   "limits": [
+    "Europe PMC 常超固定 12s 超时（issue #297）",
+    "GWAS trait 只做精确标签匹配（#296）",
+    "上游数据源许可不一，部分限商用/临床"
+   ],
+   "claims_checked": [],
+   "stars": 704,
+   "last_push": "2026-12-21",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "tooluniverse": "重工具链",
+    "scientific-agent-skills": "通用库手册"
+   },
+   "dossier": "entries/biomcp.md"
+  },
+  {
+   "slug": "citation-snowball",
+   "name": "Citation Snowball",
+   "repo": "Andy-LZH/citation-snowball",
+   "category": "literature",
+   "category_label": "文献与调研",
+   "scenario_key": "literature-snowball",
+   "scenario": "我只有**一篇**喜欢的论文，想顺着它读下去",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 运行脚本（纯标准库）",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "S2_API_KEY（建议）"
+   ],
+   "limits": [
+    "无 S2 key 时走公共池，单次 5–20 分钟",
+    "小众项目，更新停滞"
+   ],
+   "claims_checked": [],
+   "stars": 58,
+   "last_push": "2026-10-27",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "hyperresearch": "问题驱动调研"
+   },
+   "dossier": "entries/citation-snowball.md"
+  },
+  {
+   "slug": "cns-skills",
+   "name": "CNS Skills",
+   "repo": "daydayup-xq/cns-skills",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "cns-figure-engineering",
+   "scenario": "我要一张**能投稿、还能改字**的机制图/主图",
+   "license": "PolyForm-Noncommercial-1.0.0",
+   "license_status": "restricted",
+   "license_note": "PolyForm Noncommercial 1.0.0：学术/个人可用，商用不行；字体资产 AGPL-3.0 带嵌入例外。",
+   "install": "按 README 装入 skills 目录；PPTX 导出需浏览器内核",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3.9+",
+    "pymupdf/headless Chrome/python-pptx（可选）"
+   ],
+   "limits": [
+    "非商业许可，商用不行",
+    "v2.5.0-beta",
+    "「26 组跨 4 模型实测」为作者自报"
+   ],
+   "claims_checked": [
+    {
+     "claim": "26 组跨 4 个前沿模型实测",
+     "verdict": "unverified",
+     "evidence": "作者自报，无第三方复现"
+    }
+   ],
+   "stars": 146,
+   "last_push": "2026-12-21",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paperdraw": "多版并行挑稿"
+   },
+   "dossier": "entries/cns-skills.md"
+  },
+  {
+   "slug": "diagram-design",
+   "name": "Diagram Design",
+   "repo": "cathrynlavery/diagram-design",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "general-diagrams",
+   "scenario": "我要汇报/网页/博客里的**漂亮矢量图",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 作为 skill 装入",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "面向演示/文档版式，不是期刊栏宽规范"
+   ],
+   "claims_checked": [],
+   "stars": 83718,
+   "last_push": "2026-12-22",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "scientific-figure-design": "投稿框图"
+   },
+   "dossier": "entries/diagram-design.md"
+  },
+  {
+   "slug": "econagentskills",
+   "name": "EconAgentSkills",
+   "repo": "JonasWeinert/EconAgentSkills",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "econometric-design",
+   "scenario": "我做经济学/政策实证（DID/IV/RDD）",
+   "license": "CC0-1.0",
+   "license_status": "declared",
+   "install": "按 README 装入 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "R 或 Stata（部分 skill）"
+   ],
+   "limits": [
+    "2026-05 后停更",
+    "Python 生态对异质性稳健 DiD 支持弱，需切 R/Stata"
+   ],
+   "claims_checked": [],
+   "stars": 72,
+   "last_push": "2026-05-05",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {},
+   "dossier": "entries/econagentskills.md"
+  },
+  {
+   "slug": "fiji-skill",
+   "name": "Fiji Skill",
+   "repo": "YusukeKimata-Moo/fiji-skill",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "imagej-analysis",
+   "scenario": "我有一堆**荧光/显微图像**要计数、定量、分割",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "装 Fiji + Fiji-Macro-Bridge 插件，把 skill 放入 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Fiji/ImageJ"
+   ],
+   "limits": [
+    "get_image_content 只截当前图，不截整窗",
+    "改图前必须人工确认方案",
+    "53★ 小项目，批量分析前先小样本验证"
+   ],
+   "claims_checked": [
+    {
+     "claim": "四个工具 launch_fiji/run_macro/get_results/get_image_content",
+     "verdict": "true",
+     "evidence": "SKILL.md 与 references/bridge-workflow.md"
+    }
+   ],
+   "stars": 55,
+   "last_push": "2026-12-15",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "slicer-skill": "3D 医学影像"
+   },
+   "dossier": "entries/fiji-skill.md"
+  },
+  {
+   "slug": "hyperresearch",
+   "name": "Hyperresearch",
+   "repo": "jordan-gibbs/hyperresearch",
+   "category": "literature",
+   "category_label": "文献与调研",
+   "scenario_key": "deep-research-report",
+   "scenario": "我要**写综述/摸底报告**，越快越好",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "pip install hyperresearch 或按 README 装 skill",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "模型 API"
+   ],
+   "limits": [
+    "DRACO 榜首与 250+ 来源属作者自报，样本仅 10 题"
+   ],
+   "claims_checked": [],
+   "stars": 5452,
+   "last_push": "2026-12-08",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "literature-review-toolkit": "可审计文献表"
+   },
+   "dossier": "entries/hyperresearch.md"
+  },
+  {
+   "slug": "literature-review-toolkit",
+   "name": "Literature Review Toolkit",
+   "repo": "gallantlab/literature-review-toolkit",
+   "category": "literature",
+   "category_label": "文献与调研",
+   "scenario_key": "systematic-review-audit",
+   "scenario": "我要**能交出去的文献总表**，每条引用都得查得到",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 配 LITREVIEW_EMAIL / OPENALEX / S2 key 后运行",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "xlsxwriter",
+    "python-docx"
+   ],
+   "limits": [
+    "1,158 篇仅检索跑道约 1.5 小时",
+    "无 DOI 文献仍需人工复核"
+   ],
+   "claims_checked": [],
+   "stars": 25,
+   "last_push": "2026-12-20",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "hyperresearch": "快报告",
+    "citation-snowball": "单篇种子扩展"
+   },
+   "dossier": "entries/literature-review-toolkit.md"
+  },
+  {
+   "slug": "origin-pro-mcp-skill",
+   "name": "Origin Pro MCP",
+   "repo": "leima-max/origin-pro-mcp-skill",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "originpro-automation",
+   "scenario": "我要让 AI **直接操作 OriginPro** 出图（Windows）",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "pip install -e . 后按 README 配 MCP server",
+   "os": [
+    "Windows"
+   ],
+   "requires": [
+    "OriginPro 2020+（商业授权）",
+    "Windows Python 3.10+",
+    "pywin32"
+   ],
+   "limits": [
+    "Windows 独占，需正版 OriginPro",
+    "2026-05-27 后停止更新",
+    "CI 在未装 Origin 时 skip，绿灯不代表本机能跑"
+   ],
+   "claims_checked": [
+    {
+     "claim": "23 个专业工具",
+     "verdict": "true",
+     "evidence": "本地统计 @mcp.tool：project 4 + worksheet 5 + graph 5 + style 5 + fitting 2 + labtalk 2"
+    }
+   ],
+   "stars": 256,
+   "last_push": "2026-05-27",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paperdraw": "生成图片",
+    "fiji-skill": "驱动本机专业软件"
+   },
+   "dossier": "entries/origin-pro-mcp-skill.md"
+  },
+  {
+   "slug": "p-accept",
+   "name": "P-Accept",
+   "repo": "mikutyan4/P-Accept",
+   "category": "audit",
+   "category_label": "自查与核验",
+   "scenario_key": "acceptance-forecast",
+   "scenario": "我想知道**这稿能不能中**，跟往年录用差在哪",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 起本地 Web GUI 或接入 agent",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "本地模型权重"
+   ],
+   "limits": [
+    "AUC≈0.72 的相对定位，不替代真实评审",
+    "22 个会议 55,787 篇，覆盖不到的方向无参照"
+   ],
+   "claims_checked": [],
+   "stars": 1629,
+   "last_push": "2026-12-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "research-paper-lifecycle-skills": "投稿合规检查"
+   },
+   "dossier": "entries/p-accept.md"
+  },
+  {
+   "slug": "paper-craft-skills",
+   "name": "Paper Craft Skills",
+   "repo": "zsyggg/paper-craft-skills",
+   "category": "presentation",
+   "category_label": "汇报与海报",
+   "scenario_key": "talk-from-paper",
+   "scenario": "组会/答辩要讲一篇论文，要**好看",
+   "license": "无 LICENSE（默认保留所有权利）",
+   "license_status": "missing",
+   "license_note": "仓库无 LICENSE 文件且 2026-05 后停更；本地自用可以，fork/再分发需联系作者。",
+   "install": "npx skills add zsyggg/paper-craft-skills",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Node.js",
+    "生图模型额度"
+   ],
+   "limits": [
+    "幻灯片整页是图片，导出后改不了文字与数值",
+    "2026-05 后停更，无 LICENSE 不可再分发"
+   ],
+   "claims_checked": [],
+   "stars": 1900,
+   "last_push": "2026-05-29",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "research-poster-skill": "可编辑 pptx"
+   },
+   "dossier": "entries/paper-craft-skills.md"
+  },
+  {
+   "slug": "paper2rebuttal",
+   "name": "Paper2Rebuttal",
+   "repo": "AutoLab-SAI-SJTU/Paper2Rebuttal",
+   "category": "submission",
+   "category_label": "投稿与返修",
+   "scenario_key": "rebuttal-drafting",
+   "scenario": "我**收到审稿意见了**，对着几页提问不知道从哪写起",
+   "license": "无 LICENSE（默认保留所有权利）",
+   "license_status": "declared",
+   "install": "conda Python 3.10，配 .env 模型 key 后跑 app.py",
+   "os": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "requires": [
+    "Docling",
+    "模型 API",
+    "GPU（推荐）"
+   ],
+   "limits": [
+    "只搭框架，不替你补实验",
+    "CPU 完整流程最长约 1 小时，CUDA 约 15 分钟",
+    "数据集仍为 TODO 未放出"
+   ],
+   "claims_checked": [],
+   "stars": 572,
+   "last_push": "2026-08-04",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "research-paper-lifecycle-skills": "合规一条龙"
+   },
+   "dossier": "entries/paper2rebuttal.md"
+  },
+  {
+   "slug": "paperdoctor",
+   "name": "PaperDoctor",
+   "repo": "QinghongLin/paperdoctor",
+   "category": "audit",
+   "category_label": "自查与核验",
+   "scenario_key": "paper-code-consistency",
+   "scenario": "我有论文也有代码，怕数字对不上",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按 README 安装并配置 PDF 解析凭证",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "Mathpix 或 MinerU 凭证"
+   ],
+   "limits": [
+    "依赖 PDF 解析质量，公式与表格易漏",
+    "不做投稿合规检查"
+   ],
+   "claims_checked": [],
+   "stars": 257,
+   "last_push": "2026-12-21",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "zlab-ai-paper-checking": "规范体检"
+   },
+   "dossier": "entries/paperdoctor.md"
+  },
+  {
+   "slug": "paperdraw",
+   "name": "PaperDraw",
+   "repo": "xzx34/PaperDraw",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "statistical-figures",
+   "scenario": "我要**统计图/实验表**，还想以后改数字",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "按 README 安装并把图像命令写回 LaTeX",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python >= 3.10",
+    "LaTeX"
+   ],
+   "limits": [
+    "生成的是图片与重建命令，需要 LaTeX 才能装配"
+   ],
+   "claims_checked": [],
+   "stars": 1115,
+   "last_push": "2026-12-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "cns-skills": "毫米级排版"
+   },
+   "dossier": "entries/paperdraw.md"
+  },
+  {
+   "slug": "research-paper-lifecycle-skills",
+   "name": "Research Paper Lifecycle Skills",
+   "repo": "ShaishavMaisuria/research-paper-lifecycle-skills",
+   "category": "submission",
+   "category_label": "投稿与返修",
+   "scenario_key": "submission-compliance",
+   "scenario": "我要查**双盲匿名/CFP/BibTeX 真伪**，顺手写个 Rebuttal",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "按 README 装入 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "42 个 skill 粒度高，需按阶段挑用",
+    "会议规则靠联网核对，离线时会退化"
+   ],
+   "claims_checked": [],
+   "stars": 131,
+   "last_push": "2026-10-24",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paper2rebuttal": "多轮返修工作台"
+   },
+   "dossier": "entries/research-paper-lifecycle-skills.md"
+  },
+  {
+   "slug": "research-poster-skill",
+   "name": "Research Poster Skill",
+   "repo": "adam-j-ali/research-poster-skill",
+   "category": "presentation",
+   "category_label": "汇报与海报",
+   "scenario_key": "conference-poster",
+   "scenario": "我要做**学术会议海报**，之后还得自己改数字",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "复制 skills/research-poster 到 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3",
+    "python-pptx/matplotlib",
+    "LibreOffice 或 PowerPoint"
+   ],
+   "limits": [
+    "0★ 新仓，先跑自带示例验证渲染链",
+    "渲染 PDF/PNG 需 LibreOffice 或 PowerPoint"
+   ],
+   "claims_checked": [],
+   "stars": 0,
+   "last_push": "2026-12-07",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paper-craft-skills": "整页生图 PPT"
+   },
+   "dossier": "entries/research-poster-skill.md"
+  },
+  {
+   "slug": "scientific-agent-skills",
+   "name": "Scientific Agent Skills（K-Dense）",
+   "repo": "K-Dense-AI/scientific-agent-skills",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "science-skill-library",
+   "scenario": "我想让 AI **直接生图 + 自动挑毛病**，先看几个版本",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "/plugin 装整库，或单独复制 skills/<name>",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3.10+（部分 skill）"
+   ],
+   "limits": [
+    "177 个 skill 全装显著挤占上下文",
+    "README「250,000+ 科学家」为厂商自述",
+    "scientific-schematics 需 OPENROUTER_API_KEY 且产物为位图"
+   ],
+   "claims_checked": [
+    {
+     "claim": "250,000+ 科学家在用",
+     "verdict": "unverified",
+     "evidence": "厂商自述，无第三方核验"
+    }
+   ],
+   "stars": 61474,
+   "last_push": "2026-12-21",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "alterlab-academic-skills": "学科流程 + eval"
+   },
+   "dossier": "entries/scientific-agent-skills.md"
+  },
+  {
+   "slug": "scientific-figure-design",
+   "name": "Scientific Figure Design",
+   "repo": "qhy991/Scientific-Figure-Design",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "drawio-schematics",
+   "scenario": "我要论文里的**方法框图**，而且事后还得能用 Draw.io 改",
+   "license": "other (见 LICENSE)",
+   "license_status": "declared",
+   "install": "按 README 安装 skill 与 drawio 导出依赖",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "draw.io / diagrams.net",
+    "Python 3"
+   ],
+   "limits": [
+    "只管框图/流程图，统计数据图不归它"
+   ],
+   "claims_checked": [],
+   "stars": 68,
+   "last_push": "2026-12-18",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paperdraw": "统计图"
+   },
+   "dossier": "entries/scientific-figure-design.md"
+  },
+  {
+   "slug": "slicer-skill",
+   "name": "Slicer Skill",
+   "repo": "pieper/slicer-skill",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "medical-imaging-programming",
+   "scenario": "我写 3D Slicer / 医学影像处理代码",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "./setup.sh 选 full / lightweight / web 模式",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Fiji 无需",
+    "约 1–15 GB 索引空间"
+   ],
+   "limits": [
+    "必须先跑 setup.sh 建索引，full 约 15 GB",
+    "GitHub/Discourse 只读，不能代发帖"
+   ],
+   "claims_checked": [],
+   "stars": 54,
+   "last_push": "2026-11-28",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "fiji-skill": "2D 显微图像分析"
+   },
+   "dossier": "entries/slicer-skill.md"
+  },
+  {
+   "slug": "snap-skills",
+   "name": "Snap Skills（create-presentation）",
+   "repo": "snap-stanford/snap-skills",
+   "category": "presentation",
+   "category_label": "汇报与海报",
+   "scenario_key": "slide-deck-web",
+   "scenario": "我要网页版演示（Markdown 写、带演讲备注）",
+   "license": "无 LICENSE（默认保留所有权利）",
+   "license_status": "missing",
+   "license_note": "仓库无 LICENSE 文件，默认保留所有权利；本地自用可以，不能再分发。",
+   "install": "npx skills add snap-stanford/snap-skills --skill create-presentation",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Node.js"
+   ],
+   "limits": [
+    "产出 Slidev 网页演示，不生成 .pptx/Keynote"
+   ],
+   "claims_checked": [],
+   "stars": 103,
+   "last_push": "2026-07-30",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paper-craft-skills": "生图 PPTX"
+   },
+   "dossier": "entries/snap-skills.md"
+  },
+  {
+   "slug": "taste-amplifier",
+   "name": "Taste Amplifier",
+   "repo": "ddunun/taste-amplifier",
+   "category": "hypothesis",
+   "category_label": "选题与假说",
+   "scenario_key": "hypothesis-triangulation",
+   "scenario": "我有**好几种解释都说得通**，拿不准下一步该比较什么",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "复制 skills/taste-amplifier（含 references）到 ~/.agents/skills",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "只做定性推演，不自动建结构方程",
+    "2026-12-17 建仓、rc 试用版"
+   ],
+   "claims_checked": [],
+   "stars": 5,
+   "last_push": "2026-12-17",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "citation-snowball": "读什么",
+    "hyperresearch": "搜什么"
+   },
+   "dossier": "entries/taste-amplifier.md"
+  },
+  {
+   "slug": "texagent-aaai",
+   "name": "TexAgent Skills（PKU）",
+   "repo": "xrh917/Texagent-aaai",
+   "category": "submission",
+   "category_label": "投稿与返修",
+   "scenario_key": "latex-closure",
+   "scenario": "我要让 AI **直接改 LaTeX 源码、重编译、再验 PDF",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "复制 skills/runtime/ 下 7 个目录到论文项目 .agents/skills/",
+   "os": [
+    "Linux",
+    "macOS"
+   ],
+   "requires": [
+    "Python 3.10+",
+    "TeX Live extra",
+    "Node 22 + Codex CLI 0.164.0"
+   ],
+   "limits": [
+    "1★ 新仓，成熟度靠论文背书",
+    "官方 quick start 以 Ubuntu 22.04 为目标"
+   ],
+   "claims_checked": [
+    {
+     "claim": "750 项任务、平均完成度 61.4%→85.6%",
+     "verdict": "true",
+     "evidence": "arXiv:2612.28517 摘要：0.614→0.856，三种 agent–model 组合"
+    }
+   ],
+   "stars": 57,
+   "last_push": "2026-12-12",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "zlab-ai-paper-checking": "内容规范",
+    "paperdoctor": "论文↔代码"
+   },
+   "dossier": "entries/texagent-aaai.md"
+  },
+  {
+   "slug": "tooluniverse",
+   "name": "ToolUniverse",
+   "repo": "mims-harvard/ToolUniverse",
+   "category": "domain",
+   "category_label": "领域专用",
+   "scenario_key": "biomedical-multi-tool",
+   "scenario": "我要做生信/药理/药物发现的多步流程",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "uv 安装并接入 MCP",
+   "os": [
+    "macOS",
+    "Linux"
+   ],
+   "requires": [
+    "Python 3.10+",
+    "uv"
+   ],
+   "limits": [
+    "2700+ 工具全量注入会爆上下文，用 Compact Mode",
+    "Apple Silicon 需 macOS ≥ 14"
+   ],
+   "claims_checked": [],
+   "stars": 1956,
+   "last_push": "2026-12-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "biomcp": "轻量检索"
+   },
+   "dossier": "entries/tooluniverse.md"
+  },
+  {
+   "slug": "zlab-ai-paper-checking",
+   "name": "ZLab 论文自查",
+   "repo": "zlab-princeton-internal/ai-paper-checking",
+   "category": "audit",
+   "category_label": "自查与核验",
+   "scenario_key": "manuscript-audit",
+   "scenario": "LaTeX 定稿了，想全面体检一遍",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "按仓库 README 装入 agent skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "纯写作规范体检，不核对代码实现"
+   ],
+   "claims_checked": [],
+   "stars": 325,
+   "last_push": "2026-05-11",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "paperdoctor": "论文↔代码一致性"
+   },
+   "dossier": "entries/zlab-ai-paper-checking.md"
+  },
+  {
+   "slug": "zlab-figure-guide",
+   "name": "ZLab 科研制图规范",
+   "repo": "zlab-princeton-internal/figure-guide",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "figure-standards",
+   "scenario": "我想先知道「什么算学术图表合格」",
+   "license": "CC-BY-4.0",
+   "license_status": "declared",
+   "install": "作为规范阅读，配合出图 skill 使用",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "只定标准不出图"
+   ],
+   "claims_checked": [],
+   "stars": 1641,
+   "last_push": "2026-12-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "scientific-figure-design": "照着规范画 drawio"
+   },
+   "dossier": "entries/zlab-figure-guide.md"
+  },
+  {
+   "slug": "zlab-writing-guide",
+   "name": "ZLab 顶会写作规范",
+   "repo": "zlab-princeton-internal/writing-guide",
+   "category": "writing",
+   "category_label": "动笔写作",
+   "scenario_key": "writing-standards",
+   "scenario": "我不知道顶会论文的「规矩」，或者导师说我故事没讲清",
+   "license": "CC-BY-4.0",
+   "license_status": "declared",
+   "install": "把仓库内容作为规范阅读或整体拷入 agent 的 skills 目录",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Agent Skills 运行时"
+   ],
+   "limits": [
+    "是规范与检查清单，不是自动改写器",
+    "内部仓库，无权限时克隆失败属预期"
+   ],
+   "claims_checked": [],
+   "stars": 3440,
+   "last_push": "2026-12-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-23",
+   "related": {
+    "best-paper-writing-skill": "出初稿"
+   },
+   "dossier": "entries/zlab-writing-guide.md"
+  }
+ ]
+}
