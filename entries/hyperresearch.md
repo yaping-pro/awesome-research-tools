@@ -14,9 +14,9 @@ requires: ["Python 3", "模型 API"]
 limits:
   - "DRACO 榜首与 250+ 来源属作者自报，样本仅 10 题"
 claims_checked: []
-stars: 5452
+stars: 5453
 last_push: "2026-12-08"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

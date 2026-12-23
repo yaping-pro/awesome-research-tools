@@ -15,9 +15,9 @@ limits:
   - "是规范与检查清单，不是自动改写器"
   - "内部仓库，无权限时克隆失败属预期"
 claims_checked: []
-stars: 3440
+stars: 3442
 last_push: "2026-12-23"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

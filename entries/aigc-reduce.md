@@ -22,9 +22,9 @@ claims_checked:
   - claim: "降低 AIGC 查重率"
     verdict: "partial"
     evidence: "仓库自述：降分靠重写，换词只挪 0.01"
-stars: 1015
+stars: 1016
 last_push: "2026-12-12"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

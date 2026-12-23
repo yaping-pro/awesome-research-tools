@@ -14,9 +14,9 @@ requires: ["Agent Skills 运行时"]
 limits:
   - "只定标准不出图"
 claims_checked: []
-stars: 1641
+stars: 1643
 last_push: "2026-12-23"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

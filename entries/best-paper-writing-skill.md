@@ -18,9 +18,9 @@ claims_checked:
   - claim: "60 篇获奖论文全部用于生成"
     verdict: "partial"
     evidence: "55 篇逐句标注 + 5 篇 2024 年留作测试，见 PAPER_LIST.md"
-stars: 1962
+stars: 1963
 last_push: "2026-11-26"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

@@ -14,9 +14,9 @@ requires: ["Python >= 3.10", "LaTeX"]
 limits:
   - "生成的是图片与重建命令，需要 LaTeX 才能装配"
 claims_checked: []
-stars: 1115
+stars: 1116
 last_push: "2026-12-23"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

@@ -19,9 +19,9 @@ claims_checked:
   - claim: "250,000+ 科学家在用"
     verdict: "unverified"
     evidence: "厂商自述，无第三方核验"
-stars: 61474
+stars: 61476
 last_push: "2026-12-21"
-status: "active"
+status: active
 verified_by: "steven"
 verified_at: "2026-12-23"
 related:

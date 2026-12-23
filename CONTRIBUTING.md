@@ -83,3 +83,12 @@ related:
 ## 反馈失效
 
 用 `stale.yml` issue 模板，写清：你用它做了什么、实际结果、与档案哪一行不符。这类 issue 会被优先转成 `limits` / `claims_checked` 的修订。
+
+## 反馈 SLA
+
+- **48 小时内**：每条 `stale-report` 至少被分类一次（需要更多信息 / 已复现 / 无法复现）。
+- **已复现**：7 天内改 `limits` 或 `claims_checked`，并在 [docs/field-notes.md](docs/field-notes.md) 留一条记录。
+- **无法复现**：不改结论，但在条目里补一句“存在相反证据 + 你的环境”，保持两边可见。
+- 复核时**不改** `verified_at` 的作者归属；署名给报告者。
+
+这条 SLA 本身也接受质询：如果它长期做不到，应当删掉而不是挂着。

@@ -52,8 +52,8 @@ def gh_meta(repo: str) -> dict:
     }
 
 
-def set_field(front: str, key: str, value: str) -> str:
-    return re.sub(rf"(?m)^{re.escape(key)}:.*$", f"{key}: {value}", front)
+def set_field(front: str, key: str, value) -> str:
+    return re.sub(rf"(?m)^{re.escape(key)}:.*$", f'{key}: "{value}"', front)
 
 
 def main() -> int:

@@ -10,6 +10,7 @@ project under entries/. CI runs this with --check and fails when README drifts.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import pathlib
 import re
@@ -54,6 +55,17 @@ def one_line(text: str, limit: int = 78) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
+def norm(value):
+    """YAML may hand back date objects; JSON needs plain strings."""
+    if isinstance(value, (dt.date, dt.datetime)):
+        return value.isoformat()
+    if isinstance(value, list):
+        return [norm(v) for v in value]
+    if isinstance(value, dict):
+        return {k: norm(v) for k, v in value.items()}
+    return value
+
+
 def as_catalog(entries: list[dict]) -> dict:
     fields = [
         "slug", "name", "repo", "category", "category_label", "scenario_key",
@@ -65,7 +77,7 @@ def as_catalog(entries: list[dict]) -> dict:
         "count": len(entries),
         "schema": "entries/_schema.json",
         "entries": [
-            {k: e[k] for k in fields if k in e} | {"dossier": e["_path"]}
+            {k: norm(e[k]) for k in fields if k in e} | {"dossier": e["_path"]}
             for e in sorted(entries, key=lambda e: e["slug"])
         ],
     }
@@ -103,6 +115,17 @@ def render_readme(entries: list[dict]) -> str:
     a("| 失效处理 | 掉出阈值即消失 | 链接烂掉 | 标 `stale` 保留，附失效原因 |")
     a("| 给谁用 | 人 | 人 | **人 + Agent**（`catalog.json` + `rcat` 检索） |")
     a("")
+    a("## 收录门禁（六条，任一不过不进正文）")
+    a("")
+    a("1. **许可可判定**：无 LICENSE 或非商业许可 → 标 🔒 并在档案里写明后果，不静默收录。")
+    a("2. **有可执行入口**：SKILL.md / CLI / MCP / 脚本；纯提示词堆砌或论文附件不算。")
+    a("3. **场景互斥**：`scenario_key` 全局唯一；能与已有条目互换的，合并或拒绝。")
+    a("4. **至少一条宣传经核对**：写进 `claims_checked`，允许裁定为 `false`，但必须写。")
+    a("5. **近 12 个月有提交**：否则只能以 `stale` 入库。")
+    a("6. **不碰红线**：盗版语料、要求上传未发表稿件到陌生服务、无来源的“通过检测”承诺。")
+    a("")
+    a("完整方法与复核流程见 [docs/methodology.md](docs/methodology.md)，提 PR 前读 [CONTRIBUTING.md](CONTRIBUTING.md)。")
+    a("")
     a("## 我现在什么情况？")
     a("")
     for cat, label, hint in CATEGORY_ORDER:
@@ -131,17 +154,6 @@ def render_readme(entries: list[dict]) -> str:
     a("```")
     a("")
     a("`catalog.json` 是同一份数据的机器视图，Agent 可直接读取或用 `rcat --json` 查询。")
-    a("")
-    a("## 收录门禁（六条，任一不过不进正文）")
-    a("")
-    a("1. **许可可判定**：无 LICENSE 或非商业许可 → 标 🔒 并在档案里写明后果，不静默收录。")
-    a("2. **有可执行入口**：SKILL.md / CLI / MCP / 脚本；纯提示词堆砌或论文附件不算。")
-    a("3. **场景互斥**：`scenario_key` 全局唯一；能与已有条目互换的，合并或拒绝。")
-    a("4. **至少一条宣传经核对**：写进 `claims_checked`，允许裁定为 `false`，但必须写。")
-    a("5. **近 12 个月有提交**：否则只能以 `stale` 入库。")
-    a("6. **不碰红线**：盗版语料、要求上传未发表稿件到陌生服务、无来源的“通过检测”承诺。")
-    a("")
-    a("完整方法与复核流程见 [docs/methodology.md](docs/methodology.md)，提 PR 前读 [CONTRIBUTING.md](CONTRIBUTING.md)。")
     a("")
     if flagged:
         a("## 许可需要你自己确认")
@@ -174,7 +186,8 @@ def render_readme(entries: list[dict]) -> str:
     a("")
     a(f"- `scripts/refresh.py` 每周核对 stars / 最后推送 / 归档状态，超过 12 个月无提交自动标 `stale`。")
     a(f"- 每条档案都有 `verified_by` 与 `verified_at`；超过 6 个月未复核会在档案顶部提示。")
-    a(f"- 反馈用不了比推荐新条目更有价值：请用 `stale.yml` issue 模板，写清你的场景和实际结果。")
+    a("- 反馈用不了比推荐新条目更有价值：请用 `stale.yml` issue 模板，写清你的场景和实际结果；已确认的记录进 [docs/field-notes.md](docs/field-notes.md)。")
+    a("- 反馈 SLA：48 小时内分类；能复现的 7 天内改档案，不能复现的把反证写进条目，两边可见。")
     a("")
     a("## 许可")
     a("")
