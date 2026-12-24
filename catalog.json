@@ -1,5 +1,5 @@
 {
- "count": 34,
+ "count": 35,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -863,6 +863,71 @@
     "paper-craft-skills": "整页生图 PPT"
    },
    "dossier": "entries/research-poster-skill.md"
+  },
+  {
+   "slug": "researchzy-academic-skills",
+   "name": "Researchzy Academic Skills",
+   "repo": "Researchzy/Researchzy-academic-skills",
+   "category": "literature",
+   "category_label": "文献与调研",
+   "scenario_key": "systematic-review-ledger",
+   "scenario": "我要做**系统综述或 Meta 分析**，检索过程、每条排除理由、PRISMA 流程都得留下能被人复查的台账",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "/plugin marketplace add Researchzy/Researchzy-academic-skills 然后按需 /plugin install researchzy-evidence@researchzy（Codex 用 codex plugin add，同一套）",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Claude Code / Codex / DeepSeek Harness 任一",
+    "Python 3（部分统计脚本）",
+    "检索插件需 Researchzy 账号"
+   ],
+   "limits": [
+    "只有 `researchzy` 这一个插件需要 Researchzy 账号（商业服务 researchzy.com）；其余 7 个装完即用。账号的额度与收费政策不在仓库里，自己去看",
+    "全文获取顺序是 Researchzy 自有 PDF → 开放获取（PMC / Unpaywall / arXiv）→ 你自己的 Elsevier/Springer/IEEE API key；「自有 PDF 库」的授权基础无法从仓库核实",
+    "41 个 skill 全装会挤占上下文：官方本身就是 8 个插件分开的，按需要装",
+    "PRISMA 流程是从台账算出来的，但纳入研究的数据提取质量仍要你抽查；台账正确不等于分析正确"
+   ],
+   "claims_checked": [
+    {
+     "claim": "集成 41 个科研 Agent Skills，分 8 个插件",
+     "verdict": "true",
+     "evidence": "本地统计：plugins/ 下 8 个目录，**/skills/*/SKILL.md 共 41 个"
+    },
+    {
+     "claim": "接入约 2.5 亿篇学术论文的检索服务",
+     "verdict": "unverified",
+     "evidence": "README 徽章与正文均写 250M；索引在服务端，仓库内无法验证条数，也未说明覆盖边界"
+    },
+    {
+     "claim": "记录检索与排除理由，并区分已读全文与仅有元数据",
+     "verdict": "true",
+     "evidence": "researchzy-systematic-review 的 SKILL 描述：搜索日志带日期与计数、每条排除给带引文的理由、PRISMA 2020 由 per-record ledger 计算"
+    },
+    {
+     "claim": "参考文献真实性核验，且引用必须附支持该句的引文",
+     "verdict": "true",
+     "evidence": "README：citation finder 只提供带 supporting quote 的论文，找不到就明说搜了什么；researchzy-reference-check 同名技能存在"
+    },
+    {
+     "claim": "Apache-2.0",
+     "verdict": "true",
+     "evidence": "LICENSE 为 Apache-2.0；例外是 researchzy-download，单独 MIT"
+    }
+   ],
+   "stars": 30,
+   "last_push": "2026-12-19",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-24",
+   "related": {
+    "literature-review-toolkit": "它做引文网络与 APA 规范、逐条 DOI 验真；这里是协议驱动的筛选与 Meta 分析台账，两者可串起来",
+    "research-paper-lifecycle-skills": "42 个轻量技能覆盖论文生命周期，适合顺手用；要做正式系统综述，用 Researchzy 的证据链",
+    "scientific-agent-skills": "177 个技能偏「包/数据库操作手册」；Researchzy 偏「流程与台账」，且检索依赖自家索引",
+    "biomcp": "查变异/通路/临床试验用 biomcp；系统综述要 PRISMA 台账用这个"
+   },
+   "dossier": "entries/researchzy-academic-skills.md"
   },
   {
    "slug": "scientific-agent-skills",
