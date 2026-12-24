@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-32-2ea043) ![active](https://img.shields.io/badge/active-32-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-23-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-33-2ea043) ![active](https://img.shields.io/badge/active-33-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-24-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -70,6 +70,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 |---|---|---|
 | 我要一张能投稿、还能改字的机制图/主图 | [CNS Skills](entries/cns-skills.md) 🔒 许可受限 | 非商业许可，商用不行 |
 | 我要论文里的方法框图，而且事后还得能用 Draw.io 改 | [Scientific Figure Design](entries/scientific-figure-design.md) | 只管框图/流程图，统计数据图不归它 |
+| 我只有方法段落和一句图注，没有任何参考图，想先一次看多版框架图再挑一个 | [PaperBanana](entries/paperbanana.md) | 产物是位图 PNG：改字、改线、投稿要求矢量时仍要重画，不能像 PPTX/SVG 那样直接编辑 |
 | 我想先知道「什么算学术图表合格」 | [ZLab 科研制图规范](entries/zlab-figure-guide.md) | 只定标准不出图 |
 | 我要汇报/网页/博客里的漂亮矢量图 | [Diagram Design](entries/diagram-design.md) | 面向演示/文档版式，不是期刊栏宽规范 |
 | 我只有一张 PNG 版示意图，想改成能拖能改字的 PPT/AI，不想从头重画 | [cell_su7](entries/cell-su7.md) | 图像要上传到第三方服务 xiaomiao-ai.com 做路径识别：未发表图/涉密图先自行评估，别直接丢 |
