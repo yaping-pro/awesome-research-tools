@@ -949,7 +949,8 @@
    "limits": [
     "177 个 skill 全装显著挤占上下文",
     "README「250,000+ 科学家」为厂商自述",
-    "scientific-schematics 需 OPENROUTER_API_KEY 且产物为位图"
+    "scientific-schematics 需 OPENROUTER_API_KEY 且产物为位图",
+    "scientific-slides 默认把每页生成整页图片再拼成 PDF；要「可编辑 PPTX」得另走 pptx skill 二次组装，文字与图分开加，需要 OPENROUTER_API_KEY"
    ],
    "claims_checked": [
     {
@@ -958,11 +959,11 @@
      "evidence": "厂商自述，无第三方核验"
     }
    ],
-   "stars": 61476,
+   "stars": 61631,
    "last_push": "2026-12-21",
    "status": "active",
    "verified_by": "steven",
-   "verified_at": "2026-12-23",
+   "verified_at": "2026-12-24",
    "related": {
     "alterlab-academic-skills": "学科流程 + eval"
    },
