@@ -91,7 +91,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 
 | 你的处境 | 档案 | 一道硬限制 |
 |---|---|---|
-| 我要让 AI 直接改 LaTeX 源码、重编译、再验 PDF | [TexAgent Skills（PKU）](entries/texagent-aaai.md) | 1★ 新仓，成熟度靠论文背书 |
+| 我要让 AI 直接改 LaTeX 源码、重编译、再验 PDF | [TexAgent Skills（PKU）](entries/texagent-aaai.md) | 新仓（2026-12-05 建仓），成熟度靠论文背书，不是社区长期打磨的产物 |
 | 我收到审稿意见了，对着几页提问不知道从哪写起 | [Paper2Rebuttal](entries/paper2rebuttal.md) | 只搭框架，不替你补实验 |
 | 我要查双盲匿名/CFP/BibTeX 真伪，顺手写个 Rebuttal | [Research Paper Lifecycle Skills](entries/research-paper-lifecycle-skills.md) | 42 个 skill 粒度高，需按阶段挑用 |
 

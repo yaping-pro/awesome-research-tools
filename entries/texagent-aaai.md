@@ -5,24 +5,25 @@ repo: "xrh917/Texagent-aaai"
 category: "submission"
 category_label: "投稿与返修"
 scenario_key: "latex-closure"
-scenario: "我要让 AI **直接改 LaTeX 源码、重编译、再验 PDF"
+scenario: "我要让 AI **直接改 LaTeX 源码**、重编译、再验 PDF"
 license: "MIT"
 license_status: "declared"
 install: "复制 skills/runtime/ 下 7 个目录到论文项目 .agents/skills/"
 os: ["Linux", "macOS"]
 requires: ["Python 3.10+", "TeX Live extra", "Node 22 + Codex CLI 0.164.0"]
 limits:
-  - "1★ 新仓，成熟度靠论文背书"
+  - "新仓（2026-12-05 建仓），成熟度靠论文背书，不是社区长期打磨的产物"
+  - "`latex-submission-review` 只审不改：匿名性、跨文件一致性的问题会报出来，改仍要你自己动手或另起一轮"
   - "官方 quick start 以 Ubuntu 22.04 为目标"
 claims_checked:
   - claim: "750 项任务、平均完成度 61.4%→85.6%"
     verdict: "true"
     evidence: "arXiv:2612.28517 摘要：0.614→0.856，三种 agent–model 组合"
-stars: 57
+stars: 100
 last_push: "2026-12-12"
 status: "active"
 verified_by: "steven"
-verified_at: "2026-12-23"
+verified_at: "2026-12-24"
 related:
   zlab-ai-paper-checking: "内容规范"
   paperdoctor: "论文↔代码"
@@ -30,7 +31,7 @@ related:
 
 # Texagent-aaai
 
-**处境**：我要让 AI **直接改 LaTeX 源码、重编译、再验 PDF
+**处境**：我要让 AI **直接改 LaTeX 源码**、重编译、再验 PDF
 
 ## 交付什么
 
