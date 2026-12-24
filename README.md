@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-35-2ea043) ![active](https://img.shields.io/badge/active-35-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-24-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-36-2ea043) ![active](https://img.shields.io/badge/active-36-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -93,6 +93,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 |---|---|---|
 | 我要让 AI 直接改 LaTeX 源码、重编译、再验 PDF | [TexAgent Skills（PKU）](entries/texagent-aaai.md) | 新仓（2026-12-05 建仓），成熟度靠论文背书，不是社区长期打磨的产物 |
 | 我收到审稿意见了，对着几页提问不知道从哪写起 | [Paper2Rebuttal](entries/paper2rebuttal.md) | 只搭框架，不替你补实验 |
+| 我稿子写完了，想先被一轮严格的模拟评审挑毛病、按意见改完再投 | [Academic Research Skills（ARS）](entries/academic-research-skills.md) 🔒 许可受限 | CC BY-NC 4.0：非商业许可，商业代写或机构对外服务不可用 |
 | 我要查双盲匿名/CFP/BibTeX 真伪，顺手写个 Rebuttal | [Research Paper Lifecycle Skills](entries/research-paper-lifecycle-skills.md) | 42 个 skill 粒度高，需按阶段挑用 |
 
 ### 汇报与海报 · 组会、答辩、ePoster
@@ -137,6 +138,7 @@ python3 scripts/find.py list --category figures --json  # 机器可读
 
 | 条目 | 许可 | 后果 |
 |---|---|---|
+| [`academic-research-skills`](entries/academic-research-skills.md) | CC-BY-NC-4.0 | CC BY-NC 4.0：仅限非商业使用，机构对外的代写/润色服务、商业产品集成都不行；改造后分发需署名。 |
 | [`cns-skills`](entries/cns-skills.md) | PolyForm-Noncommercial-1.0.0 | PolyForm Noncommercial 1.0.0：学术/个人可用，商用不行；字体资产 AGPL-3.0 带嵌入例外。 |
 | [`paper-craft-skills`](entries/paper-craft-skills.md) | 无 LICENSE（默认保留所有权利） | 仓库无 LICENSE 文件且 2026-05 后停更；本地自用可以，fork/再分发需联系作者。 |
 | [`snap-skills`](entries/snap-skills.md) | 无 LICENSE（默认保留所有权利） | 仓库无 LICENSE 文件，默认保留所有权利；本地自用可以，不能再分发。 |
