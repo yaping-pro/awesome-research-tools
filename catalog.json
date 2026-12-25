@@ -1,5 +1,5 @@
 {
- "count": 38,
+ "count": 39,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -1058,6 +1058,69 @@
     "paper-craft-skills": "整页生图 PPT"
    },
    "dossier": "entries/research-poster-skill.md"
+  },
+  {
+   "slug": "research-visuals",
+   "name": "Research Visuals（Google）",
+   "repo": "google-gemini/demolab",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "report-visuals",
+   "scenario": "研究报告已经写完，要配**数据图表、剖面图、地图**，还得让它们看起来像同一个设计师做的",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "npx skills add google-gemini/demolab --skill research-visuals（同一仓库还有 deep-research 可搭配）",
+   "os": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "requires": [
+    "Chrome/Chromium（headless 截图）",
+    "Python 3（nb3.py）",
+    "GEMINI_API_KEY（用 Nano Banana 3 时）"
+   ],
+   "limits": [
+    "97.5% 那组数据是 **AI 评审**（Gemini 4 系模型）盲测、40 主题 80 组对比，不是人类偏好投票；帖子写成「偏好率」会让人误读",
+    "图表与精确数据强制走 HTML/SVG + headless Chrome 截图，不能直接交给图像模型画；没有 Chrome 就没有位图产出",
+    "它是 Google 的 demo 复现仓（skills/prompts/scripts），模型可用性、API 配额随 Google 侧变化，不承诺长期兼容",
+    "默认纯白底 + 单一强调色；报告本身有深色主题或品牌色板时，要按 SKILL 的 surface 规则改，否则贴进文档会露白边"
+   ],
+   "claims_checked": [
+    {
+     "claim": "40 个主题盲测中获得 97.5% 偏好率",
+     "verdict": "true",
+     "evidence": "README：40-topic blind multimodal AI-judge evaluation with Gemini 4 models；deep-research+research-visuals 对 deep-research+Mermaid，80 组定向比较赢 78 组（交换对 38-0-2），即 97.5%"
+    },
+    {
+     "claim": "谷歌搞的",
+     "verdict": "true",
+     "evidence": "仓库归属 google-gemini，脚本头版权为 Google LLC，Apache-2.0"
+    },
+    {
+     "claim": "用 Nano Banana 3 和 HTML/SVG 制作图表、流程图、剖面图、科学插图、地图",
+     "verdict": "true",
+     "evidence": "SKILL.md routing 段按用途分流：表格写原生 Markdown/HTML、图表走 HTML+SVG 并由 headless Chrome 渲染 2x、剖面图先出无字透明 cutout 再叠 HTML 标注、地图与生物直接走 Nano Banana 3"
+    },
+    {
+     "claim": "两个 skill 可搭配使用",
+     "verdict": "true",
+     "evidence": "README 把 deep-research 与 research-visuals 列为配套；后者以「verified evidence」为输入前提"
+    }
+   ],
+   "stars": 9560,
+   "last_push": "2026-12-24",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-25",
+   "related": {
+    "paperbanana": "论文方法图要候选与迭代，用它；报告配图要图表/地图/剖面，用 research-visuals",
+    "ccf-figure": "先决定图结构再画，用它；这里已经假定结构清楚、要的是视觉执行",
+    "scientific-agent-skills": "scientific-schematics 面向论文示意图并自评两轮；这里面向报告配图且强制图表走代码",
+    "cns-skills": "投稿级可编辑矢量主图，用它；research-visuals 产出的是排版好的 PNG + 保留 HTML 源",
+    "paperdraw": "纯统计图/表要数字可改，用它；这里管的是多形态视觉家族与统一视觉语言"
+   },
+   "dossier": "entries/research-visuals.md"
   },
   {
    "slug": "researchzy-academic-skills",
