@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-39-2ea043) ![active](https://img.shields.io/badge/active-39-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-40-2ea043) ![active](https://img.shields.io/badge/active-40-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -125,6 +125,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 你的处境 | 档案 | 一道硬限制 |
 |---|---|---|
 | 我想亲眼看看 AI 能不能自己跑完一轮科研 | [AI-Scientist（Sakana）](entries/ai-scientist.md) | 会执行 LLM 写的代码，必须容器化断网 |
+| 我有一个会影响决策的研究问题，想让 Agent 有边界地找证据、做必要检查，并留下可复查的过程记录 | [Research Loop Skills](entries/research-loop-skills.md) | 附带的校验器只检查记录结构、引用路径、预算字段和结案条件；不判断科学真伪、来源可信度，也不强制实时花费上限 |
 
 ## 用命令行查，而不是靠记忆
 

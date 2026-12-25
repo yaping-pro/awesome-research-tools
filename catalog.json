@@ -1,5 +1,5 @@
 {
- "count": 39,
+ "count": 40,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -992,6 +992,64 @@
     "zlab-ai-paper-checking": "规范体检清单；PaperJury 会为每条意见走投票裁决并留台账"
    },
    "dossier": "entries/paperjury.md"
+  },
+  {
+   "slug": "research-loop-skills",
+   "name": "Research Loop Skills",
+   "repo": "wrencanfly/research-loop-skills",
+   "category": "autonomy",
+   "category_label": "全自动科研",
+   "scenario_key": "bounded-evidence-loop",
+   "scenario": "我有一个会影响决策的研究问题，想让 Agent **有边界地找证据、做必要检查，并留下可复查的过程记录**",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "Claude Code：把 skills/* 复制到 ~/.claude/skills/；其他 Agent：克隆仓库并让 Agent 读取 skills/research-loop/SKILL.md",
+   "os": [
+    "any"
+   ],
+   "requires": [
+    "Python 3.9+（可选结构化记录校验器；标准库，无额外依赖）",
+    "可访问的研究资料/检索或计算工具由使用者的 Agent 提供"
+   ],
+   "limits": [
+    "附带的校验器只检查记录结构、引用路径、预算字段和结案条件；不判断科学真伪、来源可信度，也不强制实时花费上限",
+    "作者明确没有测量真实研究质量、节省时间、成本效果、跨领域或跨模型表现；随附示例是小型合成/虚构任务，不是 benchmark",
+    "七个 skill 需一起复制，编排 skill 会引用同级目录；不同 Agent 客户端的加载兼容性未穷尽验证",
+    "受 Anthropic 研究报告启发，但作者明确说明工作流是自己的设计提案，未由该研究验证，也不隶属 Anthropic"
+   ],
+   "claims_checked": [
+    {
+     "claim": "七个可组合的 Agent Skills，覆盖研究问题界定到结论交付",
+     "verdict": "true",
+     "evidence": "README 七技能表及 skills/ 目录：research-loop、research-frame、research-evidence、research-hypothesize、research-execute、research-verify、research-synthesize；流程可从当前证据缺口进入，不强制逐阶段走完"
+    },
+    {
+     "claim": "附带零依赖 Python 校验器与测试",
+     "verdict": "true",
+     "evidence": "README Optional structured records：Python 3.9+ standard library only；scripts/research_run.py；tests/test_research_run.py；validation.md 记载 14 项测试通过（2026-11-07）"
+    },
+    {
+     "claim": "能验证研究结论是否科学正确",
+     "verdict": "false",
+     "evidence": "README Honest scope 明确校验器不判断 scientific truth / source credibility；docs/validation.md 明确无真实质量与跨模型效果测量"
+    },
+    {
+     "claim": "Anthropic 研究验证了本工作流有效",
+     "verdict": "false",
+     "evidence": "README 与 docs/source-notes.md 明确：Anthropic 报告只是灵感来源；此工作流为作者提出的设计，未被该研究验证、无官方关联"
+    }
+   ],
+   "stars": 162,
+   "last_push": "2026-11-08",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-25",
+   "related": {
+    "academic-research-skills": "学术论文从调研到模拟评审、写作的专用流水线；Research Loop 面向任意领域的有界研究问题，MIT 且不测评研究质量",
+    "taste-amplifier": "聚焦多种解释的定性比较与下一步实验；Research Loop 覆盖更广的证据搜集、执行、校验和决策交接",
+    "hyperresearch": "要快速跨库生成综述/摸底报告用它；要留下可重跑检查、证据映射与停止规则用 Research Loop"
+   },
+   "dossier": "entries/research-loop-skills.md"
   },
   {
    "slug": "research-paper-lifecycle-skills",
