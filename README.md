@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-40-2ea043) ![active](https://img.shields.io/badge/active-40-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-42-2ea043) ![active](https://img.shields.io/badge/active-42-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -116,6 +116,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 我要做空间转录组/单细胞/化学信息学这类具体分析，不想自己拼库 | [AlterLab Academic Skills](entries/alterlab-academic-skills.md) | 241 个 skill 全装会挤占上下文，按领域装 |
 | 我做经济学/政策实证（DID/IV/RDD） | [EconAgentSkills](entries/econagentskills.md) | 2026-05 后停更 |
 | 我有一堆荧光/显微图像要计数、定量、分割 | [Fiji Skill](entries/fiji-skill.md) | get_image_content 只截当前图，不截整窗 |
+| 我有一篇公式多、双栏排版复杂的外文论文，想读译文，同时尽量保留原 PDF 的版式 | [PDFMathTranslate / BabelDOC](entries/pdfmathtranslate.md) | PDF 排版保留是尽量而非逐像素保证；复杂表格、公式、扫描页、双栏混排仍需人工对照原文，译文不能代替原论文 |
 | 我写 3D Slicer / 医学影像处理代码 | [Slicer Skill](entries/slicer-skill.md) | 必须先跑 setup.sh 建索引，full 约 15 GB |
 | 我要让 AI 直接操作 OriginPro 出图（Windows） | [Origin Pro MCP](entries/origin-pro-mcp-skill.md) | Windows 独占，需正版 OriginPro |
 | 我想让 AI 直接生图 + 自动挑毛病，先看几个版本 | [Scientific Agent Skills（K-Dense）](entries/scientific-agent-skills.md) | 177 个 skill 全装显著挤占上下文 |
@@ -126,6 +127,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 |---|---|---|
 | 我想亲眼看看 AI 能不能自己跑完一轮科研 | [AI-Scientist（Sakana）](entries/ai-scientist.md) | 会执行 LLM 写的代码，必须容器化断网 |
 | 我有一个会影响决策的研究问题，想让 Agent 有边界地找证据、做必要检查，并留下可复查的过程记录 | [Research Loop Skills](entries/research-loop-skills.md) | 附带的校验器只检查记录结构、引用路径、预算字段和结案条件；不判断科学真伪、来源可信度，也不强制实时花费上限 |
+| 我已经有研究想法和实验记录，想让多 Agent 把它们整理成一份带文献综述、图表和 LaTeX 结构的论文初稿 | [PaperOrchestra](entries/paper-orchestra.md) | 这是多 Agent 成稿框架，不是研究验证器；输出中的引用、数字、实验结论、新颖性与图表都必须由作者对原始数据逐项核对，禁… |
 
 ## 用命令行查，而不是靠记忆
 
