@@ -1,19 +1,19 @@
 ---
 slug: "paperjury"
 name: "PaperJury"
-repo: "Spark-To-Paper-Skills/paperjury-codex"
+repo: "Spark-To-Paper-Skills/paperjury"
 category: "submission"
 category_label: "投稿与返修"
 scenario_key: "review-triage-latex"
 scenario: "我手上有一堆审稿意见（或 AI 预审结果），要判断**哪些真必须改、哪些是审稿人读错了**，然后把有效的直接改进 LaTeX"
 license: "MIT"
 license_status: "declared"
-install: "codex marketplace add Spark-To-Paper-Skills/paperjury-codex，再在插件界面装 PaperJury Codex（需 Node.js）"
+install: "Claude Code：/plugin marketplace add Spark-To-Paper-Skills/paperjury 后 /plugin install paperjury@Spark-To-Paper-Skills；Codex 用户另装 paperjury-codex（需 Node.js）"
 os: ["any"]
-requires: ["Codex（Codex-first）", "Node.js", "LaTeX 工具链（编译守卫用）"]
+requires: ["Claude Code 主仓；Codex 另有移植版", "Node.js", "LaTeX 工具链（编译守卫用）"]
 limits:
   - "只做 CS 会议 LaTeX 稿的评审与直改；官方明说 not for 从零写论文、生成图、写正式 rebuttal"
-  - "2026-08-09 后未再更新（4 个多月）；239★ 的小仓，靠的是协议设计而不是社区规模"
+  - "主仓 2026-08-14 后未再更新（4 个多月）；Codex 移植版 2026-08-09 后未更新。主仓约 1.2k★，热度不等于评审已校准"
   - "裁决是启发式投票：quorum ≥ 80%、单侧 > 60% 才定论，否者升到 12 人陪审；这是流程纪律，不是学术判断"
   - "重大实质修改要你显式授权，且 close criterion 只能靠改已有文字满足，不能靠补新实验"
 claims_checked:
@@ -28,12 +28,12 @@ claims_checked:
     evidence: "仓库含 11 个 Node 脚本：apply-patch、anchor-diff、compile-guard、compliance-check、ledger、journal、cross-ref 等；改稿走 edit-safety 链并在授权后落最小补丁"
   - claim: "支持 Codex"
     verdict: "true"
-    evidence: "仓库定位即 Codex-first port；`.codex-plugin/plugin.json` 与 `codex/` 运行时说明齐备，另有 `.agents/plugins/marketplace.json`"
+    evidence: "主仓 README 提供 Claude Code marketplace 安装；同组织另有 MIT 的 `paperjury-codex` 移植版，独立维护，最近推送 2026-08-09"
   - claim: "MIT 开源"
     verdict: "true"
-    evidence: "LICENSE 为 MIT；仓库 239★（2026-12-25 查询）"
-stars: 239
-last_push: "2026-08-09"
+    evidence: "主仓及 Codex 移植版均为 MIT；主仓 1,232★（2026-12-25 查询），Codex 移植版 240★"
+stars: 1232
+last_push: "2026-08-14"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-25"
@@ -50,8 +50,8 @@ related:
 
 ## 交付什么
 
-- **来源**：[`Spark-To-Paper-Skills/paperjury-codex`](https://github.com/Spark-To-Paper-Skills/paperjury-codex)（MIT，239★，2026-06 建仓、2026-08-09 最后更新）
-- **三种模式**：direct-edit（最常见：你说「把这段改成…」，它直接改 LaTeX）、review（投稿前挑刺）、auto（目标驱动的评审—修改循环）。
+- **来源**：[`Spark-To-Paper-Skills/paperjury`](https://github.com/Spark-To-Paper-Skills/paperjury)（MIT，1,232★，2026-06 建仓、2026-08-14 最后更新）；Claude Code 主仓。Codex 用户用同组织的 [`paperjury-codex`](https://github.com/Spark-To-Paper-Skills/paperjury-codex) 移植版（MIT，240★，最近更新 2026-08-09）。
+- **三种模式**：direct-edit（最常见：你说「把这段改成…」，它直接改 LaTeX 或 Markdown）、review（投稿前挑刺）、auto（目标驱动的评审—修改循环）。
 - **协议是它真正的价值**（`SKILL.md` 九步）：评审者隔离读完**整篇**才给意见，每条必须**逐字引用原文**，引不出就算没读 → 语义去重合并 → 机械问题走 polish、实质重大问题进「trial」：先全稿辩护，再由 5 名**互不通信**的陪审（可扩到 12）投票，quorum ≥ 80% 且单侧 > 60% 才定论，结论分 `invalid-drop` / `valid-fixable` / `author-required` / `escalate` → 改前做 recall-audit（捞回被误杀的意见）→ **作者授权**后才落最小补丁 → 编译守卫与合规检查。
 - **11 个 Node 脚本承担确定性部分**：`apply-patch`、`anchor-diff`、`compile-guard`、`compliance-check`、`ledger`、`journal`、`cross-ref`、`doctor` 等，还有 tests。
 - **适合什么时候用**：
