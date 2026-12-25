@@ -1,5 +1,5 @@
 {
- "count": 42,
+ "count": 43,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -652,6 +652,66 @@
     "citation-snowball": "单篇种子扩展"
    },
    "dossier": "entries/literature-review-toolkit.md"
+  },
+  {
+   "slug": "next-ai-draw-io",
+   "name": "Next AI Draw.io",
+   "repo": "DayuanJiang/next-ai-draw-io",
+   "category": "figures",
+   "category_label": "画图",
+   "scenario_key": "conversational-diagram-editing",
+   "scenario": "我有现成的 Draw.io 图、草图或架构源文件，想用对话让 AI **修改/重画，同时保留每个图形对象可编辑、可撤销**",
+   "license": "Apache-2.0",
+   "license_status": "declared",
+   "install": "桌面版直接安装；Claude Code 可 `claude mcp add --scope user drawio -- npx @next-ai-drawio/mcp-server@latest`；其他支持 MCP 的客户端见官方安装页",
+   "os": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "requires": [
+    "Node.js（MCP 方式）或官方桌面应用",
+    "支持的 LLM provider 与 API key；可配置 Ollama 本地模型"
+   ],
+   "limits": [
+    "通过模型生成/修改时，当前画布、上传的图像/PDF或源文件内容会作为上下文交给所配置的模型服务；API key 保存在浏览器不等于素材不离开设备，敏感图稿避免用公用在线 Demo",
+    "输出是可编辑 Draw.io/XML 图形，不保证对截图/手绘进行像素级复刻；连线逻辑、节点关系和生成的代码架构图仍要人工核对",
+    "在线 Demo 有使用额度限制；自带 key 可解除额度限制，但模型 API 仍可能收费",
+    "不同模型输出的布局与图标遵循程度有差异；官方 Gallery 的样例展示能力，不等于对任意复杂图的质量保证"
+   ],
+   "claims_checked": [
+    {
+     "claim": "可从文字、截图、手绘、PDF、Markdown 或代码生成/修改 Draw.io 图",
+     "verdict": "true",
+     "evidence": "README Features：sentence-to-diagram；支持 screenshot/sketch redraw、上传 PDF/Markdown/code 生成图；MCP 可读 Terraform/CDK/CloudFormation 并绘制"
+    },
+    {
+     "claim": "图形对象保持可编辑，并可比较、撤销或恢复 AI 修改",
+     "verdict": "true",
+     "evidence": "README：输出是 normal draw.io diagram，可逐个移动/改名/改样式；每次 AI 改动形成 version，可 compare/restore/undo，支持 .drawio/.png/.svg 导出"
+    },
+    {
+     "claim": "支持 MCP 与桌面端",
+     "verdict": "true",
+     "evidence": "README 为 Claude Code、Cursor、VS Code 等提供 MCP 安装；另有 Windows/macOS/Linux 桌面版 releases"
+    },
+    {
+     "claim": "自带 key 的情况下素材绝不发送到任何服务端",
+     "verdict": "partial",
+     "evidence": "README 只承诺 key 留在浏览器、不发送服务器保存；图像/画布仍需发给配置的模型服务处理。自托管或本地模型可降低外传面，但须按实际配置核验"
+    }
+   ],
+   "stars": 37708,
+   "last_push": "2026-12-25",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-25",
+   "related": {
+    "cell-su7": "要把位图高保真反推成可编辑 PPT/AI，用它；要对话式生成/修改原生 Draw.io 图，用 Next AI Draw.io",
+    "scientific-figure-design": "需要论文技术图的设计规范与手工可编辑 draw.io 源文件，用它；想在真实 Draw.io 画布里让 AI 交互改图，用 Next AI Draw.io",
+    "paperbanana": "从论文段落批量生成方法图候选，用它；已有图或源文件要对话式修改并保留对象，用 Next AI Draw.io"
+   },
+   "dossier": "entries/next-ai-draw-io.md"
   },
   {
    "slug": "origin-pro-mcp-skill",

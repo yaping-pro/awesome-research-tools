@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-42-2ea043) ![active](https://img.shields.io/badge/active-42-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-43-2ea043) ![active](https://img.shields.io/badge/active-43-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -70,6 +70,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 你的处境 | 档案 | 一道硬限制 |
 |---|---|---|
 | 我要一张能投稿、还能改字的机制图/主图 | [CNS Skills](entries/cns-skills.md) 🔒 许可受限 | 非商业许可，商用不行 |
+| 我有现成的 Draw.io 图、草图或架构源文件，想用对话让 AI 修改/重画，同时保留每个图形对象可编辑、可撤销 | [Next AI Draw.io](entries/next-ai-draw-io.md) | 通过模型生成/修改时，当前画布、上传的图像/PDF或源文件内容会作为上下文交给所配置的模型服务；API key 保存在浏览… |
 | 我要论文里的方法框图，而且事后还得能用 Draw.io 改 | [Scientific Figure Design](entries/scientific-figure-design.md) | 只管框图/流程图，统计数据图不归它 |
 | 我只有方法段落和一句图注，没有任何参考图，想先一次看多版框架图再挑一个 | [PaperBanana](entries/paperbanana.md) | 产物是位图 PNG：改字、改线、投稿要求矢量时仍要重画，不能像 PPTX/SVG 那样直接编辑 |
 | 主图排版没底，想先看看同类顶会的 Figure 1 都怎么画，再决定自己动手还是交给工具 | [Top-Conf Figure Gallery](entries/topconf-figure-gallery.md) 🔒 许可受限 | FigureForge 的后端源码不在仓库里（services/ 只有 analytics）：自托管只能拿到静态画廊与图片… |
