@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-37-2ea043) ![active](https://img.shields.io/badge/active-37-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-38-2ea043) ![active](https://img.shields.io/badge/active-38-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -94,6 +94,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 |---|---|---|
 | 我要让 AI 直接改 LaTeX 源码、重编译、再验 PDF | [TexAgent Skills（PKU）](entries/texagent-aaai.md) | 新仓（2026-12-05 建仓），成熟度靠论文背书，不是社区长期打磨的产物 |
 | 我收到审稿意见了，对着几页提问不知道从哪写起 | [Paper2Rebuttal](entries/paper2rebuttal.md) | 只搭框架，不替你补实验 |
+| 我手上有一堆审稿意见（或 AI 预审结果），要判断哪些真必须改、哪些是审稿人读错了，然后把有效的直接改进 LaTeX | [PaperJury](entries/paperjury.md) | 只做 CS 会议 LaTeX 稿的评审与直改；官方明说 not for 从零写论文、生成图、写正式 rebuttal |
 | 我稿子写完了，想先被一轮严格的模拟评审挑毛病、按意见改完再投 | [Academic Research Skills（ARS）](entries/academic-research-skills.md) 🔒 许可受限 | CC BY-NC 4.0：非商业许可，商业代写或机构对外服务不可用 |
 | 我要查双盲匿名/CFP/BibTeX 真伪，顺手写个 Rebuttal | [Research Paper Lifecycle Skills](entries/research-paper-lifecycle-skills.md) | 42 个 skill 粒度高，需按阶段挑用 |
 
