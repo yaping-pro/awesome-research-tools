@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-43-2ea043) ![active](https://img.shields.io/badge/active-43-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-25-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-44-2ea043) ![active](https://img.shields.io/badge/active-44-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-26-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -77,6 +77,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 我想先知道「什么算学术图表合格」 | [ZLab 科研制图规范](entries/zlab-figure-guide.md) | 只定标准不出图 |
 | AI 画的图全是“左边输入—中间模型—右边输出”，我想按论文类型换一种图结构再让模型画 | [CCF-Figure](entries/ccf-figure.md) | 它不画图：只输出英文绘图提示词，实际出图要靠你接的图像模型，且成图后科学准确性仍要人核 |
 | 我要汇报/网页/博客里的漂亮矢量图 | [Diagram Design](entries/diagram-design.md) | 面向演示/文档版式，不是期刊栏宽规范 |
+| 我要的统计图得像 Nature/Cell/Science 的图：字号、栏宽、矢量导出、色盲友好都对，还想出图前被审稿人… | [Academic Figure Skill](entries/academic-figure-skill.md) | 它是 Skill 包 + 生产脚本，需要本机有 Python 或 R 运行环境；脚本依赖缺失时先补齐，首次跑要自己处理环境 |
 | 我只有一张 PNG 版示意图，想改成能拖能改字的 PPT/AI，不想从头重画 | [cell_su7](entries/cell-su7.md) | 图像要上传到第三方服务 xiaomiao-ai.com 做路径识别：未发表图/涉密图先自行评估，别直接丢 |
 | 研究报告已经写完，要配数据图表、剖面图、地图，还得让它们看起来像同一个设计师做的 | [Research Visuals（Google）](entries/research-visuals.md) | 97.5% 那组数据是 AI 评审（Gemini 4 系模型）盲测、40 主题 80 组对比，不是人类偏好投票；帖子写成「… |
 | 我要统计图/实验表，还想以后改数字 | [PaperDraw](entries/paperdraw.md) | 生成的是图片与重建命令，需要 LaTeX 才能装配 |
