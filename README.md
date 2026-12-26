@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-44-2ea043) ![active](https://img.shields.io/badge/active-44-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-26-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-45-2ea043) ![active](https://img.shields.io/badge/active-45-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -88,6 +88,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 |---|---|---|
 | 我想知道这稿能不能中，跟往年录用差在哪 | [P-Accept](entries/p-accept.md) | AUC≈0.72 的相对定位，不替代真实评审 |
 | 我的稿子读起来一眼 AI 味，模板句和机械过渡满天飞 | [AIGC Reduce](entries/aigc-reduce.md) | 不承诺任何检测分数：确定性替换仅挪约 0.01 |
+| 我的论文引用列表由 AI 整理，要投稿前检查是否存在真实 DOI 配假标题这类虚假引用（模型最难被察觉的编造） | [`cite-verify`](entries/cite-verify.md) | 它检查的是元数据匹配（DOI/arXiv 号对标题），不能验证论文内容是否真的支持你的观点；必须亲自读原文核实引文用法 |
 | LaTeX 定稿了，想全面体检一遍 | [ZLab 论文自查](entries/zlab-ai-paper-checking.md) | 纯写作规范体检，不核对代码实现 |
 | 我有论文也有代码，怕数字对不上 | [PaperDoctor](entries/paperdoctor.md) | 依赖 PDF 解析质量，公式与表格易漏 |
 
