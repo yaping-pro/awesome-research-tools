@@ -1,5 +1,5 @@
 {
- "count": 47,
+ "count": 48,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -897,6 +897,72 @@
     "paperbanana": "从论文段落批量生成方法图候选，用它；已有图或源文件要对话式修改并保留对象，用 Next AI Draw.io"
    },
    "dossier": "entries/next-ai-draw-io.md"
+  },
+  {
+   "slug": "nofake",
+   "name": "NoFake",
+   "repo": "LagouSage/NoFake",
+   "category": "audit",
+   "category_label": "自查与核验",
+   "scenario_key": "research-fraud-data-image-detection",
+   "scenario": "我的论文投稿前要**检测数据表是否有复制、拼凑、随机数伪装的痕迹，以及图片是否在论文内或跨论文被重复使用**，特别是医学、生命科学领域",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "Codex 或 Claude Code：直接发链接 https://github.com/LagouSage/NoFake；或 git clone 后 sh scripts/setup.sh（macOS/Linux）或 powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\\scripts\\setup.ps1（Windows）",
+   "os": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "requires": [
+    "Python 3.13+（脚本自动下载 uv 管理）",
+    "curl、openssl、tar（系统自带或 setup 自动装）",
+    "Codex / Claude Code 等能调本地命令的 AI 助手"
+   ],
+   "limits": [
+    "主要面向**医学、生命科学论文**，其他学科（物理、化学、工程）的检测规则可能不完全适配",
+    "依赖**公开的原始数据和补充材料**；若论文无开源表格或所有图都是光栅无源文件，检测能力受限",
+    "图像检测局限于**可见的复用痕迹**（像素相似度、几何变换）；无法从理论层面判断实验设计是否合理",
+    "数据分析检测本地完成，但获取论文和补充材料需网络访问；机构或个人使用需自行考虑涉及论文的隐私和学术伦理"
+   ],
+   "claims_checked": [
+    {
+     "claim": "支持表格数据的精确复算（整列加减、倍数放大、复制微调、跨表拼凑、随机数识别）",
+     "verdict": "true",
+     "evidence": "README section 1 明确列出五种手工加工手法与随机数序列识别；演示实例展示 975 对读数完全一致的检测"
+    },
+    {
+     "claim": "支持图像复用检测（单图内部、同文不同图、跨论文）且抗干扰（裁切、旋转、镜像、调色）",
+     "verdict": "true",
+     "evidence": "README section 2 明确说明图像特征配准与像素级比对；示例用灰度相关系数 0.9977 检出 Western blot 泳道复用"
+    },
+    {
+     "claim": "支持单篇精读和批量 PI 核查",
+     "verdict": "true",
+     "evidence": "README section 怎么用 列出三大场景（单篇、PI 批量、未发表材料）"
+    },
+    {
+     "claim": "生成 PubPeer 评论草稿和中英文证据海报",
+     "verdict": "true",
+     "evidence": "README section 顺手全包的事 明确提及；示例给出三份完整草稿"
+    },
+    {
+     "claim": "零编程上手、AI 一键安装",
+     "verdict": "true",
+     "evidence": "README section 怎么上手 明确说明发链接即可；setup 脚本全自动"
+    }
+   ],
+   "stars": 101,
+   "last_push": "2026-12-25",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-27",
+   "related": {
+    "cite-verify": "检查引文真伪（DOI-标题匹配）；这个检查**原始数据和图像**的真伪",
+    "p-accept": "模拟评审评分；这个聚焦**具体数据造假检测**",
+    "zlab-ai-paper-checking": "AI 论文自查（文风、格式、逻辑）；这个聚焦**数据和图像物理痕迹**"
+   },
+   "dossier": "entries/nofake.md"
   },
   {
    "slug": "origin-pro-mcp-skill",

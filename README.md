@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-47-2ea043) ![active](https://img.shields.io/badge/active-47-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-48-2ea043) ![active](https://img.shields.io/badge/active-48-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -93,6 +93,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 我的论文引用列表由 AI 整理，要投稿前检查是否存在真实 DOI 配假标题这类虚假引用（模型最难被察觉的编造） | [`cite-verify`](entries/cite-verify.md) | 它检查的是元数据匹配（DOI/arXiv 号对标题），不能验证论文内容是否真的支持你的观点；必须亲自读原文核实引文用法 |
 | LaTeX 定稿了，想全面体检一遍 | [ZLab 论文自查](entries/zlab-ai-paper-checking.md) | 纯写作规范体检，不核对代码实现 |
 | 我有论文也有代码，怕数字对不上 | [PaperDoctor](entries/paperdoctor.md) | 依赖 PDF 解析质量，公式与表格易漏 |
+| 我的论文投稿前要检测数据表是否有复制、拼凑、随机数伪装的痕迹，以及图片是否在论文内或跨论文被重复使用，特别是医学、生命… | [NoFake](entries/nofake.md) | 主要面向医学、生命科学论文，其他学科（物理、化学、工程）的检测规则可能不完全适配 |
 
 ### 投稿与返修 · 会议规则、返修、工程闭环
 
