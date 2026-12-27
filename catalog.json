@@ -1,5 +1,5 @@
 {
- "count": 48,
+ "count": 49,
  "schema": "entries/_schema.json",
  "entries": [
   {
@@ -605,6 +605,76 @@
     "paperdraw": "多版并行挑稿"
    },
    "dossier": "entries/cns-skills.md"
+  },
+  {
+   "slug": "deep-research-skills",
+   "name": "Deep Research Skills",
+   "repo": "Weizhena/Deep-Research-skills",
+   "category": "literature",
+   "category_label": "文献与调研",
+   "scenario_key": "compare-matrix-deep-research",
+   "scenario": "我要对**一批对象做横向对比**（十几款工具/竞品/论文），先自己定好几个对比字段，再逐项深挖，最后汇总成一张带目录的报告，中途还想手动加对象或加字段",
+   "license": "MIT",
+   "license_status": "declared",
+   "install": "Claude Code：cp -r skills/research-en/* ~/.claude/skills/，再 cp agents/web-search-agent.md 与 agents/web-search-modules/ 到 ~/.claude/agents/；OpenCode/Codex 各有一套对应文件（README 有完整命令）",
+   "os": [
+    "macOS",
+    "Linux"
+   ],
+   "requires": [
+    "Claude Code / OpenCode / Codex",
+    "Python + pyyaml",
+    "可用的 WebSearch（OpenCode 必须 OPENCODE_ENABLE_EXA=1）"
+   ],
+   "limits": [
+    "深度调研阶段的质量取决于宿主 WebSearch：OpenCode 不设 OPENCODE_ENABLE_EXA=1 只剩 web fetch，效果明显变弱；Codex 需要 multi_agent 特性",
+    "安装要手动复制 skills 与 agents 到 ~/.claude 或 ~/.codex，Codex 还得改 config.toml 或跑 scripts/install-codex.sh；依赖 pyyaml",
+    "每个 item 起一个独立 subagent 深挖，token 与时间随 item 数线性涨（README 示例 17 个 item）",
+    "只做汇总不做引文核验：报告阶段对不确定的值直接跳过，要核真假引用得另用 cite-verify",
+    "最后推送 2026-08-23（约 4 个月未更新），无 tag / Release"
+   ],
+   "claims_checked": [
+    {
+     "claim": "5 个命令：/research、/research-add-items、/research-add-fields、/research-deep、/research-report",
+     "verdict": "true",
+     "evidence": "skills/research-en/ 下正好对应 5 个 SKILL.md 目录；README 命令表一致"
+    },
+    {
+     "claim": "两阶段：先生成大纲（items + fields），再逐项深挖",
+     "verdict": "true",
+     "evidence": "README Phase 1 生成研究清单与字段，Phase 2 对每个 item 并行 agent 深挖，Phase 3 出 report.md"
+    },
+    {
+     "claim": "支持 Claude Code / OpenCode / Codex 三端",
+     "verdict": "true",
+     "evidence": "仓库有 skills/research-{en,zh}、skills/research-codex-{en,zh}、agents/web-search-{agent,opencode}.md、agents-codex/web-researcher.toml、scripts/install-codex.sh"
+    },
+    {
+     "claim": "human-in-the-loop：每个阶段可干预，可增补 items/fields",
+     "verdict": "true",
+     "evidence": "两个 add 命令专门用于追加对象与字段；SKILL.md 的 allowed-tools 含 AskUserQuestion"
+    },
+    {
+     "claim": "灵感来自 RhinoInsight 论文（arXiv:2511.18743）",
+     "verdict": "true",
+     "evidence": "README 顶部引用该论文链接"
+    },
+    {
+     "claim": "2776 stars，MIT",
+     "verdict": "true",
+     "evidence": "GitHub API：stargazerCount=2776，license=mit，建仓 2025-12-29，最后推送 2026-08-23"
+    }
+   ],
+   "stars": 2776,
+   "last_push": "2026-08-23",
+   "status": "active",
+   "verified_by": "steven",
+   "verified_at": "2026-12-27",
+   "related": {
+    "hyperresearch": "hyperresearch 直接出综述/摸底报告；这个先出**对比矩阵**（items × fields）再逐项深挖，适合横向评测",
+    "imozuru": "imozuru 从陌生领域零开始溯源；这个从你已知道要对比哪些对象开始"
+   },
+   "dossier": "entries/deep-research-skills.md"
   },
   {
    "slug": "diagram-design",
