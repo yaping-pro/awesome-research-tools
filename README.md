@@ -7,6 +7,10 @@
 **中文** · [English](README.en.md)
 
 ## 为什么不是又一个 awesome 列表
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg">
+  <img src="docs/assets/architecture-light.svg" alt="Awesome Research Tools 架构：3 入口 → 48 条档案 → 自动生成 README/catalog，CI 门禁" width="100%">
+</picture>
 
 | | 星标排行榜 | 链接清单 | 本仓库 |
 |---|---|---|---|
