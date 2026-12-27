@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-49-2ea043) ![active](https://img.shields.io/badge/active-49-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-50-2ea043) ![active](https://img.shields.io/badge/active-50-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -127,6 +127,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 我要做空间转录组/单细胞/化学信息学这类具体分析，不想自己拼库 | [AlterLab Academic Skills](entries/alterlab-academic-skills.md) | 241 个 skill 全装会挤占上下文，按领域装 |
 | 我做经济学/政策实证（DID/IV/RDD） | [EconAgentSkills](entries/econagentskills.md) | 2026-05 后停更 |
 | 我有一堆荧光/显微图像要计数、定量、分割 | [Fiji Skill](entries/fiji-skill.md) | get_image_content 只截当前图，不截整窗 |
+| 我在 3D Slicer 里要把 CT/MRI 里的器官或病灶分割出来：鼠标点几下、画一笔、拉个框就出 3D 分割，不… | [SlicerNNInteractive](entries/slicer-nninteractive.md) | 模型权重是 CC BY-NC-SA 4.0（非商用），代码才 Apache-2.0；商用要单独确认授权 |
 | 我有一篇公式多、双栏排版复杂的外文论文，想读译文，同时尽量保留原 PDF 的版式 | [PDFMathTranslate / BabelDOC](entries/pdfmathtranslate.md) | PDF 排版保留是尽量而非逐像素保证；复杂表格、公式、扫描页、双栏混排仍需人工对照原文，译文不能代替原论文 |
 | 我写 3D Slicer / 医学影像处理代码 | [Slicer Skill](entries/slicer-skill.md) | 必须先跑 setup.sh 建索引，full 约 15 GB |
 | 我要让 AI 直接操作 OriginPro 出图（Windows） | [Origin Pro MCP](entries/origin-pro-mcp-skill.md) | Windows 独占，需正版 OriginPro |
