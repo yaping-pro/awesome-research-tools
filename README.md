@@ -2,7 +2,7 @@
 
 > 科研 Agent 工具**按处境检索**的清单：每一条都写明交付什么、有哪些硬限制、宣传里哪句站不住。不看星标排名，只看你此刻该用哪个。
 
-![entries](https://img.shields.io/badge/entries-46-2ea043) ![active](https://img.shields.io/badge/active-46-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
+![entries](https://img.shields.io/badge/entries-47-2ea043) ![active](https://img.shields.io/badge/active-47-2ea043) ![verified](https://img.shields.io/badge/verified-2026-12-27-1f6feb) ![license](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey) [![ci](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/yaping-pro/awesome-research-tools/actions/workflows/ci.yml)
 
 **中文** · [English](README.en.md)
 
@@ -53,6 +53,7 @@ $ python3 scripts/find.py "审稿意见不知道从哪写"
 | 你的处境 | 档案 | 一道硬限制 |
 |---|---|---|
 | 我要写综述/摸底报告，越快越好 | [Hyperresearch](entries/hyperresearch.md) | DRACO 榜首与 250+ 来源属作者自报，样本仅 10 题 |
+| 我要开题一个陌生领域，连搜什么关键词都不知道，需要从零开始系统地追踪该领域的所有权威来源、主要学者、核心论文、一次文献… | [`imozuru`](entries/imozuru.md) | 依赖 AI 判断「什么是权威来源」，仍可能漏掉隐没的分支文献或非英语权威 |
 | 我只有一篇喜欢的论文，想顺着它读下去 | [Citation Snowball](entries/citation-snowball.md) | 无 S2 key 时走公共池，单次 5–20 分钟 |
 | 我要能交出去的文献总表，每条引用都得查得到 | [Literature Review Toolkit](entries/literature-review-toolkit.md) | 1,158 篇仅检索跑道约 1.5 小时 |
 | 我要做系统综述或 Meta 分析，检索过程、每条排除理由、PRISMA 流程都得留下能被人复查的台账 | [Researchzy Academic Skills](entries/researchzy-academic-skills.md) | 只有 researchzy 这一个插件需要 Researchzy 账号（商业服务 researchzy.com）；其余 7… |
