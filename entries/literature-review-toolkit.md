@@ -16,7 +16,7 @@ limits:
   - "无 DOI 文献仍需人工复核"
 claims_checked: []
 stars: 25
-last_push: "2026-12-20"
+last_push: "2026-12-24"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-23"

@@ -19,7 +19,7 @@ claims_checked:
   - claim: "750 项任务、平均完成度 61.4%→85.6%"
     verdict: "true"
     evidence: "arXiv:2612.28517 摘要：0.614→0.856，三种 agent–model 组合"
-stars: 100
+stars: 110
 last_push: "2026-12-12"
 status: "active"
 verified_by: "steven"

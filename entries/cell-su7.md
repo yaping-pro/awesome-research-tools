@@ -26,8 +26,8 @@ claims_checked:
   - claim: "MIT 开源、最近一直在更新"
     verdict: "true"
     evidence: "LICENSE=MIT；pushed_at 2026-12-19"
-stars: 677
-last_push: "2026-12-19"
+stars: 687
+last_push: "2026-12-27"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-23"

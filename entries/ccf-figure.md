@@ -28,7 +28,7 @@ claims_checked:
   - claim: "MIT 开源"
     verdict: "true"
     evidence: "LICENSE 为 MIT；仓库 324★（2026-12-25 查询）"
-stars: 324
+stars: 349
 last_push: "2026-06-15"
 status: "active"
 verified_by: "steven"

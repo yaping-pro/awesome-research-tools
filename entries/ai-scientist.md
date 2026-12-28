@@ -19,7 +19,7 @@ claims_checked:
   - claim: "论文有 ICML 版本"
     verdict: "unverified"
     evidence: "仓库 CITATION 指 arXiv:2408.06292 预印本；v2 是另一个仓库"
-stars: 15174
+stars: 15187
 last_push: "2026-12-09"
 status: "active"
 verified_by: "steven"

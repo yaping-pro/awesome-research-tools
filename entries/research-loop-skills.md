@@ -29,7 +29,7 @@ claims_checked:
   - claim: "Anthropic 研究验证了本工作流有效"
     verdict: "false"
     evidence: "README 与 docs/source-notes.md 明确：Anthropic 报告只是灵感来源；此工作流为作者提出的设计，未被该研究验证、无官方关联"
-stars: 162
+stars: 164
 last_push: "2026-11-08"
 status: "active"
 verified_by: "steven"

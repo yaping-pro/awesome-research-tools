@@ -15,7 +15,7 @@ limits:
   - "必须先跑 setup.sh 建索引，full 约 15 GB"
   - "GitHub/Discourse 只读，不能代发帖"
 claims_checked: []
-stars: 54
+stars: 56
 last_push: "2026-11-28"
 status: "active"
 verified_by: "steven"

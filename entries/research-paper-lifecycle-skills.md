@@ -15,7 +15,7 @@ limits:
   - "42 个 skill 粒度高，需按阶段挑用"
   - "会议规则靠联网核对，离线时会退化"
 claims_checked: []
-stars: 131
+stars: 133
 last_push: "2026-10-24"
 status: "active"
 verified_by: "steven"

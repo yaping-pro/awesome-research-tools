@@ -30,7 +30,7 @@ claims_checked:
   - claim: "作者评测可由仓库直接复现"
     verdict: "false"
     evidence: "README Dataset 明确写明论文使用的数据集未包含在代码仓库，将来另行发布"
-stars: 8311
+stars: 8441
 last_push: "2026-12-21"
 status: "active"
 verified_by: "steven"

@@ -32,7 +32,7 @@ claims_checked:
   - claim: "Apache-2.0"
     verdict: "true"
     evidence: "LICENSE 为 Apache-2.0；例外是 researchzy-download，单独 MIT"
-stars: 30
+stars: 36
 last_push: "2026-12-19"
 status: "active"
 verified_by: "steven"

@@ -29,7 +29,7 @@ claims_checked:
   - claim: "黑白打印友好、符合无障碍访问"
     verdict: "partial"
     evidence: "IEEE 风格文档强调黑白打印支持；但无显式色盲友好声明，需自查"
-stars: 9557
+stars: 9575
 last_push: "2026-06-23"
 status: "active"
 verified_by: "steven"

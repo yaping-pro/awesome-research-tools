@@ -16,8 +16,8 @@ limits:
   - "GWAS trait 只做精确标签匹配（#296）"
   - "上游数据源许可不一，部分限商用/临床"
 claims_checked: []
-stars: 704
-last_push: "2026-12-21"
+stars: 712
+last_push: "2026-12-26"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-23"

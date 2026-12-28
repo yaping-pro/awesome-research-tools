@@ -19,7 +19,7 @@ claims_checked:
   - claim: "四个工具 launch_fiji/run_macro/get_results/get_image_content"
     verdict: "true"
     evidence: "SKILL.md 与 references/bridge-workflow.md"
-stars: 55
+stars: 56
 last_push: "2026-12-15"
 status: "active"
 verified_by: "steven"

@@ -14,7 +14,7 @@ requires: ["Agent Skills 运行时"]
 limits:
   - "纯写作规范体检，不核对代码实现"
 claims_checked: []
-stars: 325
+stars: 351
 last_push: "2026-05-11"
 status: "active"
 verified_by: "steven"

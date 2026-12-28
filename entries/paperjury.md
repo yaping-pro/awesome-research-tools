@@ -32,7 +32,7 @@ claims_checked:
   - claim: "MIT 开源"
     verdict: "true"
     evidence: "主仓及 Codex 移植版均为 MIT；主仓 1,232★（2026-12-25 查询），Codex 移植版 240★"
-stars: 1232
+stars: 1253
 last_push: "2026-08-14"
 status: "active"
 verified_by: "steven"

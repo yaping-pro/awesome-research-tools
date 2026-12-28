@@ -36,8 +36,8 @@ claims_checked:
   - claim: "GitHub 3 万 + star"
     verdict: "true"
     evidence: "61,712★（2026-12-25 查询），帖子低估"
-stars: 61712
-last_push: "2026-12-24"
+stars: 62023
+last_push: "2026-12-28"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-25"

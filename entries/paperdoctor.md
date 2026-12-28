@@ -15,7 +15,7 @@ limits:
   - "依赖 PDF 解析质量，公式与表格易漏"
   - "不做投稿合规检查"
 claims_checked: []
-stars: 257
+stars: 260
 last_push: "2026-12-21"
 status: "active"
 verified_by: "steven"

@@ -29,8 +29,8 @@ claims_checked:
   - claim: "自带 key 的情况下素材绝不发送到任何服务端"
     verdict: "partial"
     evidence: "README 只承诺 key 留在浏览器、不发送服务器保存；图像/画布仍需发给配置的模型服务处理。自托管或本地模型可降低外传面，但须按实际配置核验"
-stars: 37708
-last_push: "2026-12-25"
+stars: 37742
+last_push: "2026-12-27"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-25"

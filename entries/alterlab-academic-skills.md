@@ -15,7 +15,7 @@ limits:
   - "241 个 skill 全装会挤占上下文，按领域装"
   - "广不等于深，用前看 evals 与 last_updated"
 claims_checked: []
-stars: 108
+stars: 107
 last_push: "2026-12-16"
 status: "active"
 verified_by: "steven"

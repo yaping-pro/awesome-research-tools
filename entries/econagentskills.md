@@ -15,7 +15,7 @@ limits:
   - "2026-05 后停更"
   - "Python 生态对异质性稳健 DiD 支持弱，需切 R/Stata"
 claims_checked: []
-stars: 72
+stars: 77
 last_push: "2026-05-05"
 status: "active"
 verified_by: "steven"

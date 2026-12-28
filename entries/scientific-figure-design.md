@@ -14,7 +14,7 @@ requires: ["draw.io / diagrams.net", "Python 3"]
 limits:
   - "只管框图/流程图，统计数据图不归它"
 claims_checked: []
-stars: 68
+stars: 70
 last_push: "2026-12-18"
 status: "active"
 verified_by: "steven"

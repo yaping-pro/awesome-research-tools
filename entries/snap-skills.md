@@ -15,7 +15,7 @@ requires: ["Node.js"]
 limits:
   - "产出 Slidev 网页演示，不生成 .pptx/Keynote"
 claims_checked: []
-stars: 103
+stars: 115
 last_push: "2026-07-30"
 status: "active"
 verified_by: "steven"

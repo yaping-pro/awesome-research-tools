@@ -32,7 +32,7 @@ claims_checked:
   - claim: "零编程上手、AI 一键安装"
     verdict: "true"
     evidence: "README section 怎么上手 明确说明发链接即可；setup 脚本全自动"
-stars: 101
+stars: 202
 last_push: "2026-12-25"
 status: "active"
 verified_by: "steven"

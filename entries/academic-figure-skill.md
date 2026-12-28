@@ -30,7 +30,7 @@ claims_checked:
   - claim: "输出的图可直接进行编辑"
     verdict: "partial"
     evidence: "交付为矢量 PDF/SVG + 生成脚本 + 统计/QA 报告，改版靠改脚本重跑；不是 PowerPoint/Illustrator 原生可拖拽对象"
-stars: 863
+stars: 922
 last_push: "2026-07-12"
 status: "active"
 verified_by: "steven"

@@ -16,7 +16,7 @@ limits:
   - "2026-10 后未更新"
   - "管不了相关性夸大成因果"
 claims_checked: []
-stars: 2783
+stars: 2828
 last_push: "2026-10-17"
 status: "active"
 verified_by: "steven"

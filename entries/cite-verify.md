@@ -29,7 +29,7 @@ claims_checked:
   - claim: "防篡改与假阳性：subset attack resistance、stopword handling、短标题保护、LaTeX 规范化、Unicode 规范化"
     verdict: "true"
     evidence: "README Security 与 SECURITY.md 详细列出所有对抗防御；tests/ 目录有 20 案例对抗测试套件"
-stars: 6
+stars: 8
 last_push: "2026-04-25"
 status: "active"
 verified_by: "steven"

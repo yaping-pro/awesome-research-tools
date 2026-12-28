@@ -29,8 +29,8 @@ claims_checked:
   - claim: "Google Research 出品"
     verdict: "false"
     evidence: "README 尾注：This is not an officially supported Google product；作者自述方法成形于 Google 实习期"
-stars: 8118
-last_push: "2026-12-10"
+stars: 8177
+last_push: "2026-12-24"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-24"

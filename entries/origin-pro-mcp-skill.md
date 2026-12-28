@@ -19,7 +19,7 @@ claims_checked:
   - claim: "23 个专业工具"
     verdict: "true"
     evidence: "本地统计 @mcp.tool：project 4 + worksheet 5 + graph 5 + style 5 + fitting 2 + labtalk 2"
-stars: 256
+stars: 274
 last_push: "2026-05-27"
 status: "active"
 verified_by: "steven"

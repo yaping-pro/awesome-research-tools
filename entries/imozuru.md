@@ -32,7 +32,7 @@ claims_checked:
   - claim: "2000+ 收藏（原 10 月推文 1.5 万收藏），2100+ stars"
     verdict: "true"
     evidence: "GitHub 显示 2,119★；原推文数据来自帖子引用"
-stars: 2119
+stars: 2126
 last_push: "2026-12-25"
 status: "active"
 verified_by: "steven"

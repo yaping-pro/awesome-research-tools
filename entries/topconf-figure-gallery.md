@@ -32,7 +32,7 @@ claims_checked:
   - claim: "Oral / Spotlight / 获奖论文带角标"
     verdict: "true"
     evidence: "README 徽章体系与筛选维度含录取等级；画廊支持按会议、年份、等级、图类型筛选"
-stars: 3213
+stars: 3371
 last_push: "2026-12-21"
 status: "active"
 verified_by: "steven"

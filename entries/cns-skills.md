@@ -20,8 +20,8 @@ claims_checked:
   - claim: "26 组跨 4 个前沿模型实测"
     verdict: "unverified"
     evidence: "作者自报，无第三方复现"
-stars: 146
-last_push: "2026-12-21"
+stars: 234
+last_push: "2026-12-27"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-23"

@@ -36,7 +36,7 @@ claims_checked:
   - claim: "175 stars，Apache-2.0，论文 arXiv:2504.07991"
     verdict: "true"
     evidence: "GitHub API：stargazerCount=175，license=apache-2.0，建仓 2025-03-10，最后推送 2026-11-25；README 引用 arXiv:2504.07991"
-stars: 175
+stars: 181
 last_push: "2026-11-25"
 status: "active"
 verified_by: "steven"

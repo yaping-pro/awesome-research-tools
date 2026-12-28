@@ -30,8 +30,8 @@ claims_checked:
   - claim: "译出的 PDF 能完整保留复杂论文排版"
     verdict: "partial"
     evidence: "项目介绍称 preserve layout；issues/文档对扫描页、布局模型、ultrafast 启发式模式均有具体限制，因此应理解为尽力保留，不是版式精确保证"
-stars: 39239
-last_push: "2026-12-25"
+stars: 39309
+last_push: "2026-12-28"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-25"

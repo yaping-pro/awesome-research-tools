@@ -50,7 +50,7 @@
      "evidence": "交付为矢量 PDF/SVG + 生成脚本 + 统计/QA 报告，改版靠改脚本重跑；不是 PowerPoint/Illustrator 原生可拖拽对象"
     }
    ],
-   "stars": 863,
+   "stars": 922,
    "last_push": "2026-07-12",
    "status": "active",
    "verified_by": "steven",
@@ -120,8 +120,8 @@
      "evidence": "61,712★（2026-12-25 查询），帖子低估"
     }
    ],
-   "stars": 61712,
-   "last_push": "2026-12-24",
+   "stars": 62023,
+   "last_push": "2026-12-28",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-25",
@@ -165,7 +165,7 @@
      "evidence": "仓库 CITATION 指 arXiv:2408.06292 预印本；v2 是另一个仓库"
     }
    ],
-   "stars": 15174,
+   "stars": 15187,
    "last_push": "2026-12-09",
    "status": "active",
    "verified_by": "steven",
@@ -210,7 +210,7 @@
      "evidence": "仓库自述：降分靠重写，换词只挪 0.01"
     }
    ],
-   "stars": 1016,
+   "stars": 1074,
    "last_push": "2026-12-12",
    "status": "active",
    "verified_by": "steven",
@@ -243,7 +243,7 @@
     "广不等于深，用前看 evals 与 last_updated"
    ],
    "claims_checked": [],
-   "stars": 108,
+   "stars": 107,
    "last_push": "2026-12-16",
    "status": "active",
    "verified_by": "steven",
@@ -276,7 +276,7 @@
     "管不了相关性夸大成因果"
    ],
    "claims_checked": [],
-   "stars": 2783,
+   "stars": 2828,
    "last_push": "2026-10-17",
    "status": "active",
    "verified_by": "steven",
@@ -314,7 +314,7 @@
      "evidence": "55 篇逐句标注 + 5 篇 2024 年留作测试，见 PAPER_LIST.md"
     }
    ],
-   "stars": 1963,
+   "stars": 2148,
    "last_push": "2026-11-26",
    "status": "active",
    "verified_by": "steven",
@@ -348,8 +348,8 @@
     "上游数据源许可不一，部分限商用/临床"
    ],
    "claims_checked": [],
-   "stars": 704,
-   "last_push": "2026-12-21",
+   "stars": 712,
+   "last_push": "2026-12-26",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -404,7 +404,7 @@
      "evidence": "LICENSE 为 MIT；仓库 324★（2026-12-25 查询）"
     }
    ],
-   "stars": 324,
+   "stars": 349,
    "last_push": "2026-06-15",
    "status": "active",
    "verified_by": "steven",
@@ -461,8 +461,8 @@
      "evidence": "LICENSE=MIT；pushed_at 2026-12-19"
     }
    ],
-   "stars": 677,
-   "last_push": "2026-12-19",
+   "stars": 687,
+   "last_push": "2026-12-27",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -496,7 +496,7 @@
     "小众项目，更新停滞"
    ],
    "claims_checked": [],
-   "stars": 58,
+   "stars": 62,
    "last_push": "2026-10-27",
    "status": "active",
    "verified_by": "steven",
@@ -554,7 +554,7 @@
      "evidence": "README Security 与 SECURITY.md 详细列出所有对抗防御；tests/ 目录有 20 案例对抗测试套件"
     }
    ],
-   "stars": 6,
+   "stars": 8,
    "last_push": "2026-04-25",
    "status": "active",
    "verified_by": "steven",
@@ -596,8 +596,8 @@
      "evidence": "作者自报，无第三方复现"
     }
    ],
-   "stars": 146,
-   "last_push": "2026-12-21",
+   "stars": 234,
+   "last_push": "2026-12-27",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -665,7 +665,7 @@
      "evidence": "GitHub API：stargazerCount=2776，license=mit，建仓 2025-12-29，最后推送 2026-08-23"
     }
    ],
-   "stars": 2776,
+   "stars": 2794,
    "last_push": "2026-08-23",
    "status": "active",
    "verified_by": "steven",
@@ -697,8 +697,8 @@
     "面向演示/文档版式，不是期刊栏宽规范"
    ],
    "claims_checked": [],
-   "stars": 83720,
-   "last_push": "2026-12-22",
+   "stars": 84426,
+   "last_push": "2026-12-26",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -729,7 +729,7 @@
     "Python 生态对异质性稳健 DiD 支持弱，需切 R/Stata"
    ],
    "claims_checked": [],
-   "stars": 72,
+   "stars": 77,
    "last_push": "2026-05-05",
    "status": "active",
    "verified_by": "steven",
@@ -766,7 +766,7 @@
      "evidence": "SKILL.md 与 references/bridge-workflow.md"
     }
    ],
-   "stars": 55,
+   "stars": 56,
    "last_push": "2026-12-15",
    "status": "active",
    "verified_by": "steven",
@@ -798,7 +798,7 @@
     "DRACO 榜首与 250+ 来源属作者自报，样本仅 10 题"
    ],
    "claims_checked": [],
-   "stars": 5453,
+   "stars": 5537,
    "last_push": "2026-12-08",
    "status": "active",
    "verified_by": "steven",
@@ -861,7 +861,7 @@
      "evidence": "GitHub 显示 2,119★；原推文数据来自帖子引用"
     }
    ],
-   "stars": 2119,
+   "stars": 2126,
    "last_push": "2026-12-25",
    "status": "active",
    "verified_by": "steven",
@@ -898,7 +898,7 @@
    ],
    "claims_checked": [],
    "stars": 25,
-   "last_push": "2026-12-20",
+   "last_push": "2026-12-24",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -956,8 +956,8 @@
      "evidence": "README 只承诺 key 留在浏览器、不发送服务器保存；图像/画布仍需发给配置的模型服务处理。自托管或本地模型可降低外传面，但须按实际配置核验"
     }
    ],
-   "stars": 37708,
-   "last_push": "2026-12-25",
+   "stars": 37742,
+   "last_push": "2026-12-27",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-25",
@@ -1022,7 +1022,7 @@
      "evidence": "README section 怎么上手 明确说明发链接即可；setup 脚本全自动"
     }
    ],
-   "stars": 101,
+   "stars": 202,
    "last_push": "2026-12-25",
    "status": "active",
    "verified_by": "steven",
@@ -1065,7 +1065,7 @@
      "evidence": "本地统计 @mcp.tool：project 4 + worksheet 5 + graph 5 + style 5 + fitting 2 + labtalk 2"
     }
    ],
-   "stars": 256,
+   "stars": 274,
    "last_push": "2026-05-27",
    "status": "active",
    "verified_by": "steven",
@@ -1099,8 +1099,8 @@
     "22 个会议 55,787 篇，覆盖不到的方向无参照"
    ],
    "claims_checked": [],
-   "stars": 1631,
-   "last_push": "2026-12-23",
+   "stars": 1902,
+   "last_push": "2026-12-28",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -1133,7 +1133,7 @@
     "2026-05 后停更，无 LICENSE 不可再分发"
    ],
    "claims_checked": [],
-   "stars": 1900,
+   "stars": 1927,
    "last_push": "2026-05-29",
    "status": "active",
    "verified_by": "steven",
@@ -1194,7 +1194,7 @@
      "evidence": "README Dataset 明确写明论文使用的数据集未包含在代码仓库，将来另行发布"
     }
    ],
-   "stars": 8311,
+   "stars": 8441,
    "last_push": "2026-12-21",
    "status": "active",
    "verified_by": "steven",
@@ -1293,8 +1293,8 @@
      "evidence": "README 尾注：This is not an officially supported Google product；作者自述方法成形于 Google 实习期"
     }
    ],
-   "stars": 8118,
-   "last_push": "2026-12-10",
+   "stars": 8177,
+   "last_push": "2026-12-24",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-24",
@@ -1330,7 +1330,7 @@
     "不做投稿合规检查"
    ],
    "claims_checked": [],
-   "stars": 257,
+   "stars": 260,
    "last_push": "2026-12-21",
    "status": "active",
    "verified_by": "steven",
@@ -1362,7 +1362,7 @@
     "生成的是图片与重建命令，需要 LaTeX 才能装配"
    ],
    "claims_checked": [],
-   "stars": 1116,
+   "stars": 1287,
    "last_push": "2026-12-23",
    "status": "active",
    "verified_by": "steven",
@@ -1424,7 +1424,7 @@
      "evidence": "主仓及 Codex 移植版均为 MIT；主仓 1,232★（2026-12-25 查询），Codex 移植版 240★"
     }
    ],
-   "stars": 1232,
+   "stars": 1253,
    "last_push": "2026-08-14",
    "status": "active",
    "verified_by": "steven",
@@ -1487,8 +1487,8 @@
      "evidence": "项目介绍称 preserve layout；issues/文档对扫描页、布局模型、ultrafast 启发式模式均有具体限制，因此应理解为尽力保留，不是版式精确保证"
     }
    ],
-   "stars": 39239,
-   "last_push": "2026-12-25",
+   "stars": 39309,
+   "last_push": "2026-12-28",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-25",
@@ -1544,7 +1544,7 @@
      "evidence": "README 与 docs/source-notes.md 明确：Anthropic 报告只是灵感来源；此工作流为作者提出的设计，未被该研究验证、无官方关联"
     }
    ],
-   "stars": 162,
+   "stars": 164,
    "last_push": "2026-11-08",
    "status": "active",
    "verified_by": "steven",
@@ -1578,7 +1578,7 @@
     "会议规则靠联网核对，离线时会退化"
    ],
    "claims_checked": [],
-   "stars": 131,
+   "stars": 133,
    "last_push": "2026-10-24",
    "status": "active",
    "verified_by": "steven",
@@ -1671,7 +1671,7 @@
      "evidence": "README 把 deep-research 与 research-visuals 列为配套；后者以「verified evidence」为输入前提"
     }
    ],
-   "stars": 9560,
+   "stars": 11568,
    "last_push": "2026-12-24",
    "status": "active",
    "verified_by": "steven",
@@ -1737,7 +1737,7 @@
      "evidence": "LICENSE 为 Apache-2.0；例外是 researchzy-download，单独 MIT"
     }
    ],
-   "stars": 30,
+   "stars": 36,
    "last_push": "2026-12-19",
    "status": "active",
    "verified_by": "steven",
@@ -1800,7 +1800,7 @@
      "evidence": "IEEE 风格文档强调黑白打印支持；但无显式色盲友好声明，需自查"
     }
    ],
-   "stars": 9557,
+   "stars": 9575,
    "last_push": "2026-06-23",
    "status": "active",
    "verified_by": "steven",
@@ -1841,8 +1841,8 @@
      "evidence": "厂商自述，无第三方核验"
     }
    ],
-   "stars": 61631,
-   "last_push": "2026-12-21",
+   "stars": 61993,
+   "last_push": "2026-12-28",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-24",
@@ -1873,7 +1873,7 @@
     "只管框图/流程图，统计数据图不归它"
    ],
    "claims_checked": [],
-   "stars": 68,
+   "stars": 70,
    "last_push": "2026-12-18",
    "status": "active",
    "verified_by": "steven",
@@ -1944,7 +1944,7 @@
      "evidence": "GitHub API：stargazerCount=175，license=apache-2.0，建仓 2025-03-10，最后推送 2026-11-25；README 引用 arXiv:2504.07991"
     }
    ],
-   "stars": 175,
+   "stars": 181,
    "last_push": "2026-11-25",
    "status": "active",
    "verified_by": "steven",
@@ -1978,7 +1978,7 @@
     "GitHub/Discourse 只读，不能代发帖"
    ],
    "claims_checked": [],
-   "stars": 54,
+   "stars": 56,
    "last_push": "2026-11-28",
    "status": "active",
    "verified_by": "steven",
@@ -2010,7 +2010,7 @@
     "产出 Slidev 网页演示，不生成 .pptx/Keynote"
    ],
    "claims_checked": [],
-   "stars": 103,
+   "stars": 115,
    "last_push": "2026-07-30",
    "status": "active",
    "verified_by": "steven",
@@ -2085,7 +2085,7 @@
      "evidence": "arXiv:2612.28517 摘要：0.614→0.856，三种 agent–model 组合"
     }
    ],
-   "stars": 100,
+   "stars": 110,
    "last_push": "2026-12-12",
    "status": "active",
    "verified_by": "steven",
@@ -2120,8 +2120,8 @@
     "Apple Silicon 需 macOS ≥ 14"
    ],
    "claims_checked": [],
-   "stars": 1956,
-   "last_push": "2026-12-23",
+   "stars": 1971,
+   "last_push": "2026-12-28",
    "status": "active",
    "verified_by": "steven",
    "verified_at": "2026-12-23",
@@ -2181,7 +2181,7 @@
      "evidence": "README 徽章体系与筛选维度含录取等级；画廊支持按会议、年份、等级、图类型筛选"
     }
    ],
-   "stars": 3213,
+   "stars": 3371,
    "last_push": "2026-12-21",
    "status": "active",
    "verified_by": "steven",
@@ -2215,7 +2215,7 @@
     "纯写作规范体检，不核对代码实现"
    ],
    "claims_checked": [],
-   "stars": 325,
+   "stars": 351,
    "last_push": "2026-05-11",
    "status": "active",
    "verified_by": "steven",
@@ -2246,7 +2246,7 @@
     "只定标准不出图"
    ],
    "claims_checked": [],
-   "stars": 1643,
+   "stars": 1781,
    "last_push": "2026-12-23",
    "status": "active",
    "verified_by": "steven",
@@ -2278,7 +2278,7 @@
     "内部仓库，无权限时克隆失败属预期"
    ],
    "claims_checked": [],
-   "stars": 3442,
+   "stars": 3701,
    "last_push": "2026-12-23",
    "status": "active",
    "verified_by": "steven",

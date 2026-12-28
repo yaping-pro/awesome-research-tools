@@ -36,7 +36,7 @@ claims_checked:
   - claim: "2776 stars，MIT"
     verdict: "true"
     evidence: "GitHub API：stargazerCount=2776，license=mit，建仓 2025-12-29，最后推送 2026-08-23"
-stars: 2776
+stars: 2794
 last_push: "2026-08-23"
 status: "active"
 verified_by: "steven"

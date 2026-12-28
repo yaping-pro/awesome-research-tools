@@ -29,7 +29,7 @@ claims_checked:
   - claim: "两个 skill 可搭配使用"
     verdict: "true"
     evidence: "README 把 deep-research 与 research-visuals 列为配套；后者以「verified evidence」为输入前提"
-stars: 9560
+stars: 11568
 last_push: "2026-12-24"
 status: "active"
 verified_by: "steven"

@@ -15,8 +15,8 @@ limits:
   - "2700+ 工具全量注入会爆上下文，用 Compact Mode"
   - "Apple Silicon 需 macOS ≥ 14"
 claims_checked: []
-stars: 1956
-last_push: "2026-12-23"
+stars: 1971
+last_push: "2026-12-28"
 status: "active"
 verified_by: "steven"
 verified_at: "2026-12-23"

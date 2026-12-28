@@ -15,7 +15,7 @@ limits:
   - "无 S2 key 时走公共池，单次 5–20 分钟"
   - "小众项目，更新停滞"
 claims_checked: []
-stars: 58
+stars: 62
 last_push: "2026-10-27"
 status: "active"
 verified_by: "steven"

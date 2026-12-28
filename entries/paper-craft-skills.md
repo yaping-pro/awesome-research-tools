@@ -16,7 +16,7 @@ limits:
   - "幻灯片整页是图片，导出后改不了文字与数值"
   - "2026-05 后停更，无 LICENSE 不可再分发"
 claims_checked: []
-stars: 1900
+stars: 1927
 last_push: "2026-05-29"
 status: "active"
 verified_by: "steven"
